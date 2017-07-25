@@ -11,7 +11,8 @@ Im Rahmen dieser Arbeit wird mit der Nao Version 2.1x auf einem Linux-System gea
 ### Hersteller-Anleitung 
 Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf deren Anleitungen verwiesen.
 
-#### Zur Registrierung und Installation
+#### Choreographe
+
 1. [Anleitung zur Registreirung](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software)
 
 
@@ -20,32 +21,43 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
   1. Öffne eine Konsole
 
   1. Wechsle in das Downloads-Verzeichnis
-```
-cd /home/user/Downloads
-```
+  ```
+  cd /home/user/Downloads
+  ```
   1. Führe die Anleitung aus:
-[Anleitung zur Installation](http://doc.aldebaran.com/2-1/getting_started/installing.html)
+  [Anleitung zur Installation](http://doc.aldebaran.com/2-1/getting_started/installing.html)
 
   * Hinweis
-Sollte folgende Fehlermeldung auftreten, dann fehlen die nötigen Rechte zur Installation.
+  Sollte folgende Fehlermeldung auftreten, dann fehlen die nötigen Rechte zur Installation.
 
-```
-$ sudo choregraphe-suite-2.1.4.13-linux64-setup.run
-sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found
-```
+  ```
+  $ sudo choregraphe-suite-2.1.4.13-linux64-setup.run
+  sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found
+  ```
+ 
+  Nachfolgender Befehl setzt die Rechte der Datei choregraphe-suite-2.1.4.13-linux64-setup.run auf executabele
 
-Nachfolgender Befehl setzt die Rechte der Datei choregraphe-suite-2.1.4.13-linux64-setup.run auf executabele
+  ```
+  $ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run
+  ```
 
-```
-$ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run
-```
+  Der folgende Konsolenbefehl führt das Programm "choregraphe-suite-2.1.4.13-linux64-setup.run" aus.
+  ```
+  $ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run
+  ``` 
+  Nun öffnet sich der Installations Wizzard.
+  Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen.
+  So erhällt man eine 90-Tag-Testversion der Software.
 
-* Ausführen
-```
-$ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run
-```
-Nun öffnet sich der Installations Wizzard.
-Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen.
-So erhällt man eine 90-Tag-Testversion der Software.
+#### Webots/Simulators
+[Überischtseite Simulators](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
 
+##### Installation Webbots
+
+Ist die Software zur Simulation des Nao Roboter.
+[Herstelleranleitung zur Installation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html)
+
+* Hinweis: Das deb-Paket lies sich nicht installieren. 
+  Eine alternative Installationsmöglichkeit ist über das .bz2-File aus den Aldebaran [Software-Sourcen]
+  (https://community.ald.softbankrobotics.com/en/resources/software/language/en-gb/robot/nao-2)
 
