@@ -110,4 +110,5 @@ Dannacht muss der Installationsprozess für Webots nochmals gestartet werden:
 ```
   $ sudo dpkg -i webots_8.2.1_amd64.deb
 ```
-
+Wenn keine weitere Fehlermeldung folgt, wurde das Programm erfolgreich installiert.
+Es kann über die Konsole oder das Programmverzeichnis gestartet werden.
