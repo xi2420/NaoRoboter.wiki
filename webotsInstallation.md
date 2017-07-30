@@ -1,6 +1,10 @@
 #### Webots/Simulators
 [Überischtseite Simulators](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
 
+Vor der Installation sollte überprüft werden, ob das System auf dem installiert werden soll, die Installationsvoraussetzungen erfüllt.
+
+https://www.cyberbotics.com/doc/guide/system-requirements
+
 ##### Installation Webbots
 
 Webots ist die Software zur Simulation des Nao Roboter.
