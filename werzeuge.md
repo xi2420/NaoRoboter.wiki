@@ -8,46 +8,9 @@ Alle Hersteller-Anleitungen sind immer auch für alle Betriebssysteme.
 
 Im Rahmen dieser Arbeit wird mit der Nao Version 2.1x auf einem Linux-System gearbeitet.
 
-### Hersteller-Anleitung 
-Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf deren Anleitungen verwiesen.
-
-#### Choreographe
-
-1. [Anleitung zur Registreirung](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software)
+[Choreographe Installationsanleiutg](choreographeInstallation)
 
 
-2. Anleitung zur Installation
-
-  1. Öffne eine Konsole
-
-  1. Wechsle in das Downloads-Verzeichnis
-  ```
-  cd /home/user/Downloads
-  ```
-  1. Führe die Anleitung aus:
-  [Anleitung zur Installation](http://doc.aldebaran.com/2-1/getting_started/installing.html)
-
-  * Hinweis
-  Sollte folgende Fehlermeldung auftreten, dann fehlen die nötigen Rechte zur Installation.
-
-  ```
-  $ sudo choregraphe-suite-2.1.4.13-linux64-setup.run
-  sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found
-  ```
- 
-  Nachfolgender Befehl setzt die Rechte der Datei choregraphe-suite-2.1.4.13-linux64-setup.run auf executabele
-
-  ```
-  $ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run
-  ```
-
-  Der folgende Konsolenbefehl führt das Programm "choregraphe-suite-2.1.4.13-linux64-setup.run" aus.
-  ```
-  $ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run
-  ``` 
-  Nun öffnet sich der Installations Wizzard.
-  Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen.
-  So erhällt man eine 90-Tag-Testversion der Software.
 
 #### Webots/Simulators
 [Überischtseite Simulators](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
