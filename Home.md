@@ -4,6 +4,6 @@
 
 [Werkzeuge](werzeuge)
 
-[Vorbereitung](vorbereitung)
+[Link zur Doku](doku)
 
 [Umsetzung](umsetzung)
