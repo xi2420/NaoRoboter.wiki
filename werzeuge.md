@@ -57,7 +57,14 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
 Ist die Software zur Simulation des Nao Roboter.
 [Herstelleranleitung zur Installation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html)
 
-* Hinweis: Das deb-Paket lies sich nicht installieren. 
-  Eine alternative Installationsmöglichkeit ist über das .bz2-File aus den Aldebaran [Software-Sourcen]
-  (https://community.ald.softbankrobotics.com/en/resources/software/language/en-gb/robot/nao-2)
+* Hinweis: Das deb-Paket lies sich nicht installieren, da Abhängigkeiten nicht erfüllt wurden.
+  Installation über die Konsole:
+  ``` 
+  $ sudo dpkg -i webots_8.2.1_amd64.deb
+  ``` 
+  Darauf erfolgt, entweder eine erfolgreiche Installation oder eine Auflistung der fehlenden Pakete.
+  Installation der Pakete erfolgt einzeln mit:
+  ``` 
+  sudo apt-get install <paketname>
+  ``` 
 
