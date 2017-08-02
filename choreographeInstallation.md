@@ -46,9 +46,11 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
 
   Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen, dies geschieht durch die Auswahl 'Evaluationmode, if you have no license key'
 
-Nach Beedingung der Installation kann mit 'finish' Choreographe gestartet werden.
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto3_choreographe.png)
 
 ![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto4_choreographe.png)
+
+Nach Beedingung der Installation kann mit 'finish' Choreographe gestartet werden.
 
 ![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto5_choreographe.png)
 
