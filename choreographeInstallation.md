@@ -37,6 +37,17 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
   ``` 
   Nun öffnet sich der Installations Wizzard.
 
-![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Bildschirmfoto1_choreographe.png)
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto1_choreographe.png)
+
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto2_choreographe.png)
+
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto3_choreographe.png)
+
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto4_choreographe.png)
+
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto5_choreographe.png)
+
+![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto6_choreographe.png)
+
   Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen.
   So erhällt man eine 90-Tag-Testversion der Software.
