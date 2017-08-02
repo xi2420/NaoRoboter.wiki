@@ -37,6 +37,6 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
   ``` 
   Nun öffnet sich der Installations Wizzard.
 
-![what](Screenshots/Bildschirmfoto1_choreographe.png)
+![what](/Screenshots/Bildschirmfoto1_choreographe.png)
   Es gibt die Möglichkeit ohne Lizenez-Key die Installtation fort zu setzen.
   So erhällt man eine 90-Tag-Testversion der Software.
