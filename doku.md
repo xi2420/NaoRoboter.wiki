@@ -1,5 +1,5 @@
-# Nao-Doku/Choreographe
-Dies ist ein Link zur Herstellerdookumentation zum Nao-Roboter und der zugehörigen Software Choreographe
+# Nao-Doku/Choregraphe
+Dies ist ein Link zur Herstellerdookumentation zum Nao-Roboter und der zugehörigen Software Choregraphe
 
 http://doc.aldebaran.com/2-1/home_nao.html
 
