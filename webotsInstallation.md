@@ -58,7 +58,7 @@ Webots ist die Software zur Simulation des Nao Roboter.
           Hängt ab von: mesa-common-dev
   E: Unerfüllte Abhängigkeiten. Versuchen Sie »apt-get -f install« ohne Angabe eines Pakets (oder geben Sie eine     Lösung an).
   ``` 
-Dann hilft nur: ```  apt-get -f install ```
+Dann hilft nur: ```  sudo apt-get -f install ```
 Dannacht muss der Installationsprozess für Webots nochmals gestartet werden:
 ```
   $ sudo dpkg -i webots_8.2.1_amd64.deb
