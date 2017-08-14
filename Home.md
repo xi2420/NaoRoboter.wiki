@@ -2,7 +2,7 @@
 
 [Aufgabenbeschreibung](aufgabenstellung)
 
-[Werkzeuge](werzeuge)
+[Vorbereitung, Installation und Hardware-Anforderungen](werzeuge)
 
 [Link zur Doku](doku)
 
