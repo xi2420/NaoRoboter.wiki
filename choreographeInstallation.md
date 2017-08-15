@@ -5,15 +5,15 @@
 
 ## Anleitung zur Registrierung und Installation von Choregraphe
 
-1. [Anleitung zur Registreirung](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software)
+1. Der erste Schritt kann in der Anleitung zur Registreirung übersprungen werden. 
+   [Link zur Anleitung zur Registrierung und  zum Download](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software) 
 
-Nach Download von Choreographe:
 
 2. Anleitung zur Installation
 
   1. Öffne eine Konsole
 
-  1. Wechsle in das Verzeichnis, in dem der Download liegt. Bsp.: /home/user/Downloads
+  1. Wechsle in das Verzeichnis, in dem der Download liegt, zum Beispiel: `/home/user/Downloads`
 
   `$ cd /home/user/Downloads`
 
@@ -28,7 +28,7 @@ Sollte nach ausführen von
 
 `$ sudo choregraphe-suite-2.1.4.13-linux64-setup.run`
 
-nachfolgende Meldung in der Konsole erscheinen,$ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run so ist die .run noch nicht ausführbar.
+nachfolgende Meldung in der Konsole erscheinen, so war die .run noch nicht ausführbar.
 
  ` sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found`
  
@@ -39,9 +39,8 @@ nachfolgende Meldung in der Konsole erscheinen,$ chmod +x choregraphe-suite-2.1.
   Der folgende Konsolenbefehl führt das Programm "choregraphe-suite-2.1.4.13-linux64-setup.run" aus.
 
   `$ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run`
-  Nun öffnet sich der Installations Wizzard.* Hinweis:
-Ein vorangestelltes "$" markiert Konsolenbefehle.
-Da die Anle
+
+  Nun öffnet sich der Installations Wizzard.
 
 ![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto1_choreographe.png)
   
@@ -66,11 +65,9 @@ nload von Choreographe: 2. Anleitung zur Installation
 
 ## Anleitung zur Deinstallation von Choregraphe
 
-Wenn im Installationswizzar* Hinweis:
-Ein vorangestelltes "$" markiert Konsolenbefehle.
-Da die Anled kein eigener Installtionspfad angegeben wurde, findet man im Verzeichnis `/opt/Aldebaran Robotics/Choregraphe Suite 2.1/` eine ausführbare Datei `uninstall*`, mit der Choregraph deinstalliert werden kann.
+Wenn im Installationswizzyard kein eigener Installtionspfad angegeben wurde, findet man im Verzeichnis `/opt/Aldebaran Robotics/Choregraphe Suite 2.1/` eine ausführbare Datei `uninstall*`, mit der Choregraph deinstalliert werden kann.
 
-Dazu wechselt man beispielsweise in das Verzeichnis:
+Dazu wechselt man in das Verzeichnis:
 
   `$ cd /opt/Aldebaran\ Robotics/Choregraphe\ Suite\ 2.1/`
 
