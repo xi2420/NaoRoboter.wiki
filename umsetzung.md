@@ -33,7 +33,7 @@ Nachdem in der Webots-Konsole die nachfolgende Information erscheint, kann Chore
 
 Der simulierte Webots-Roboter wird mit gestrichelten Linien dargestellt und trägt standardmäßig den Namen des Rechners, auf dem die Simulation läuft.
 
-In der obigen Abbildung, heißt der Rechner in diesem "workstation" und da der simulierte Nao local auf dem selben Rechner läuft, wie Choregraphe, hat er den Zusatz ".local".
+In der obigen Abbildung, heißt der Rechner in diesem Beispiel "workstation" und da der simulierte Nao local auf dem selben Rechner läuft wie Choregraphe, hat er den Zusatz ".local".
 
 
 
