@@ -13,11 +13,11 @@
 
   1. Öffne eine Konsole
 
-  1. Wechsle in das Verzeichnis, in dem der Download liegt, zum Beispiel: 
+  1. Wechsle in das Verzeichnis, in dem der Download liegt.
 
-  `/home/user/Downloads` 
+     (Zum Beispiel: `/home/user/Downloads`)
 
-  `$ cd /home/user/Downloads`
+     `$ cd /home/user/Downloads`
 
   1. Führe die Anleitung aus:
   [Anleitung zur Installation](http://doc.aldebaran.com/2-1/getting_started/installing.html)
