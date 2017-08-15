@@ -14,7 +14,8 @@ Webots ist die Software zur Simulation des Nao Roboter.
 [Herstelleranleitung zur Installation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html)
 
 * Hinweis: Das deb-Paket lies sich nicht installieren, da Abhängigkeiten nicht erfüllt wurden.
-  Es gibt verschiedene Möglichkeiten .deb-Pakete zu instalierten, seihe hierfür auch den Eintrag im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/Paketinstallation_DEB/).dpkg``
+  Es gibt verschiedene Möglichkeiten .deb-Pakete zu instalierten, seihe hierfür auch den Eintrag im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/Paketinstallation_DEB/
+).dpkg``
 
 Nachfolgend wir die Installation mit dpkg beschrieben, da diese Methode unabhängig von der instllierten grafischen Softwareverwaltung für fast alle (auch ältere) Linuxsysteme funktioniert.
 
@@ -96,9 +97,13 @@ Probleme werden minimiert, wenn man weder mit Proxy noch Firewall arbeitet, dann
 
 ## Deinstallation von Webots
 
-Die Deinstallation von Webots wird beschrieben, da man nach der Installation feststellen könnte, dass man womöglich mit einer anderen Webots-Version besser bedient wäre. Vor der Installation der neuen Version muss die alte Version komplett deinstalliert werden, sonst können weitere Probleme mit Webots auftreten. Im Hersteller-Forum wird ausdrücklich auf die Deinstallation verwiesen.
+Hier wird Deinstallation von Webots beschrieben, da man nach der Installation feststellen könnte,
+dass man womöglich mit einer anderen Webots-Version besser bedient wäre.
+Vor der Installation der neuen Version muss die alte Version komplett deinstalliert werden, sonst können weitere Probleme mit Webots auftreten.
+Im Hersteller-Forum wird ausdrücklich auf die Deinstallation verwiesen.
 
-Da Webots, wie oben beschrieben, über ein Debianpaket installiert wurde, kann es über die Softwareverwaltung des Linuxsystems deinstalliert werden mit.
+Da Webots, wie oben beschrieben, über ein Debianpaket installiert wurde,
+kann es sehr einfach über die Softwareverwaltung des Linuxsystems deinstalliert werden mit.
 
 Ausführliche Informationen zur Deinstallation mit dpkg, finden sich im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/dpkg/)
 
