@@ -11,7 +11,6 @@ Gute Hinweise liefert das [Cyberbotics-Forum](https://www.cyberbotics.com/forum)
 
 Es lohnt sich das [Cyberbotics-Forum](https://www.cyberbotics.com/forum) im Vorfeld zu besuchen, um bekannte Fehler zu vermeiden.
 User mit Webots-Lizenzen können in diesem Forum Hilfe erbitten. Aus eigener Erfahrung, kann bestätigt werden, dass schnell geantwortet wird.
-orfeld zu besuchen, um bekannte Fehler zu vermeiden. User mit Webots-Lizenzen können in diesem Forum Hilfe erbitten. Aus eigener Erfahrung, kann bestätigt werden, dass schnell geantwortet wird.
 
 Durch Eingenversuch konnte im Rahmen dieser Arbeit bestätigt werden, dass mit einer integrierten Grafikkarte von Intel auf einem Laptop mit Linuxsystem Webots nicht oder nur mit vielen Fehlermeldungen gestartet ist, obwohl die neusten Grafikkarten-Treiber installiert waren.
 Durch Eingenversuch konnte im Rahmen dieser Arbeit bestätigt werden, dass mit einer integrierten Grafikkarte von Intel auf einem Laptop mit Linuxsystem Webots nicht oder nur mit vielen Fehlermeldungen gestartet ist, obwohl die neusten Grafikkarten-Treiber installiert waren.
