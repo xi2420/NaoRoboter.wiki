@@ -12,8 +12,10 @@ Es gibt eine [Anleitung zur Überprüfung der Grafikkarten-Treiber](https://www.
 
 [Herstelleranleitung zur Installation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html)
 
-* Hinweis: Das deb-Paket lies sich nicht installieren, da Abhängigkeiten nicht erfüllt wurden.
-  Es gibt verschiedene Möglichkeiten .deb-Pakete zu instalierten, siehe hierfür auch den Eintrag im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/Paketinstallation_DEB/)
+## Hinweise bei Installationsschwierigkeiten von Choregraphe
+
+Das deb-Paket lies sich nicht installieren, da Abhängigkeiten nicht erfüllt wurden. 
+Es gibt verschiedene Möglichkeiten .deb-Pakete zu instalierten, siehe hierfür auch den Eintrag im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/Paketinstallation_DEB/)
 
 Nachfolgend wir die Installation mit dpkg beschrieben, da diese Methode unabhängig von der instllierten grafischen Softwareverwaltung für fast alle (auch ältere) Linuxsysteme üblich ist.
 
@@ -36,7 +38,7 @@ Das könnte so aussehen:
    webots hängt ab von libgl1-mesa-dev; aber:
    Paket libgl1-mesa-dev ist nicht installiert.
    webots hängt ab von mesa-common Daher sollten nach Möglichkeit Paketdateien bevorzugt werden.
-Hinweis:-dev; aber:
+   Hinweis:-dev; aber:
    Paket mesa-common-dev ist nicht installiert.
 
   dpkg: Fehler beim Bearbeiten des Paketes webots (--install):
@@ -50,8 +52,10 @@ Hinweis:-dev; aber:
 
 * Hinweise:
   * Sollten Pakete mit dem Prefix "mesa-" fehlen, so ist dies ein guter Hinweis dafür, dass auch nach der erfolgreichen Installation von Webots und der Abhängigkeiten, Probleme auftreten könnten.
-  * Mesa-Pakete sind Pakete mit OpenGL-Erweiterungen, wenn diese fehlen ist das ein indiz dafür, dass Webots wahrscheinlich Schwierigkeiten mit der Grafikkarte haben wird.
+  * Mesa-Pakete sind Pakete mit OpenGL-Erweiterungen, wenn diese fehlen ist das ein Indiz dafür, dass Webots wahrscheinlich Schwierigkeiten mit der Grafikkarte haben wird.
   * Es sei hier nochmal auf die [Herstelleranforderungen](https://www.cyberbotics.com/doc/guide/system-requirements) verwiesen.
+
+
 
 Die Installation der fehlenden Pakete/Abhängigkeiten erfolgt einzeln mit dem nachfolgenden Befehl, wobei <paketname> ein Platzhalter für den Namen des zu installierenden Pakets ist.
 
@@ -77,7 +81,7 @@ Nachdem nun alle Abhängigkeiten installiert sind, kann der Installationsvorgang
 
   `$ sudo dpkg -i webots_8.2.1_amd64.deb`
 
-Wenn keine weitere Fehlermeldung folgt, wurde das Programm erfolgreich installiert.
+Wenn keine weitere Fehlermeldungen folg, wurde das Programm erfolgreich installiert.
 Es kann über die Konsole oder das Programmverzeichnis gestartet werden:
 
 `$ webots`
@@ -87,10 +91,10 @@ Es kann über die Konsole oder das Programmverzeichnis gestartet werden:
   * Sollte Webots nicht starten oder in der Webots-Konsole eine Fehlermeldung zum Lizenzserver auftreten, dann kann man webots mit `$ sudo webots` ausführen um eine (ausführlichere) Fehlermeldung zu provozieren. Es öffent sich dann auch der Wizzard zur Eingabe des Benutzerpassworts für den Lizenzserver, falls das zuvor nicht passiert ist.
   * Sollten Verbinugsschwierigkeiten zum Lizenzserver auftreten, dann gibt es verschiedene Möglichkeiten für Gründe und Lösungen:
       1. Arbeiten in einem Netz mit Proxy (z.B.: Hochschulnetz): Offiziell sollte das möglich sein und keine Probleme verursachen, jedoch aus eigener Erfahrung ist der Betrieb von Webots hinter einem Proxy nicht immer fehlerfrei.
-      1. Arbeiten hinter einer Firewall: So siehe folgeden [Forumseintrag](https://www.cyberbotics.com/forum?message=6634) und die dazugehörige [Anleitung zur Firewallkonfiguration](https://www.cyberbotics.com/doc/guide/webots-license-system)
+      1. Arbeiten hinter einer Firewall: Siehe folgeden [Forumseintrag](https://www.cyberbotics.com/forum?message=6634) und die dazugehörige [Anleitung zur Firewallkonfiguration](https://www.cyberbotics.com/doc/guide/webots-license-system)
       1. Arbeiten mit der Offlinelizenz: dazu siehe das [Forum](https://www.cyberbotics.com/forum?forum=5)
-      1. Das Arbeiten mit Webots in ert, wenn man weder mit Proxy noch Firewall arbeitet, dann braucht man auch keine Offlinelizenz.
-inigen Hochschulnetzen kann sich schwierig gestallten, da Proxy und Firewall meistens zentral konfiguriert und verwaltet werden. Als Webots-User hat man da selten oder gar keinen Einfluss darauf.
+
+Arbeiten mit Webots im Hochschulnetzen kann sich schwierig gestallten, da Proxy und Firewall meistens zentral konfiguriert und verwaltet werden. Als End-User (Student) hat man da selten oder gar keinen Einfluss darauf.
 
 * Empfehlung:
 Probleme werden minimiert, wenn man weder mit Proxy noch Firewall arbeitet, dann braucht man auch keine Offlinelizenz.
@@ -100,13 +104,15 @@ Hier könnte eine Installation von Webots und Choregraphe lokal auf dem selben R
 
 ## Deinstallation von Webots
 
-Hier wird Deinstallation von Webots beschrieben, da man nach der Installation feststellen könnte,
+Hier wird die Deinstallation von Webots beschrieben, da man nach der Installation feststellen könnte,
 dass man womöglich mit einer anderen Webots-Version besser bedient wäre.
+
 Vor der Installation der neuen Version muss die alte Version komplett deinstalliert werden, sonst können weitere Probleme mit Webots auftreten.
+
 Im Hersteller-Forum wird ausdrücklich auf die Deinstallation aller Instalationen verwiesen, bevor man eine neue Installation startet.
 
 Da Webots, wie oben beschrieben, über ein Debianpaket installiert wurde,
-kann es sehr einfach über die Softwareverwaltung des Linuxsystems deinstalliert werden mit.
+kann es sehr einfach über die Softwareverwaltung des Linuxsystems deinstalliert werden.
 
 Ausführliche Informationen zur Deinstallation mit dpkg, finden sich im [Ubuntuusers-Wiki](https://wiki.ubuntuusers.de/dpkg/)
 
