@@ -23,7 +23,7 @@ Aldebaran bietet einen Webots-Download an, der nicht dem aktuellsten entspricht.
 Grund hierfür, ist eine mögliche noch nicht fehlerfreie Kommunikation zwischen Choregraphe und Webots.
 Dieser Hinweis stammt aus dem Webots-Forum, dort wird darauf hingewiesen, dass die Fehlerwahrscheinlichkeit geringer ist, wenn man die von Aldebaran angebotene Version installiert.
 
-Im Rahmen dieser Arbeit wurde mit der neuesten Webots-Version (8.6.0) gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot gelöst werden.
+Im Rahmen dieser Arbeit wurde mit der neuesten Webots-Version (8.6.0) gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot des Rechners gelöst werden.
 
 `WARNING: naoqisim: The process crashed some time after starting successfully.`
 `WARNING: 'naoqisim' controller crashed.`
