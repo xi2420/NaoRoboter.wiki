@@ -1,11 +1,16 @@
-#### Webots/Simulators
+* Hinweise zu den Anleitungen:
+   1. Hier werden alle Installationsschritte auf einem Linux-System beschrieben.
+   1. Vorangestellte "$" kennzeichnen Befehle die in der Konsole ausgefürt werden müssen.
+
+
+## Webots/Simulators
 [Überischtseite Simulators](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
 
 Vor der Installation sollte überprüft werden, ob das System auf dem installiert werden soll, die Installationsvoraussetzungen erfüllt.
 
 https://www.cyberbotics.com/doc/guide/system-requirements
 
-##### Installation Webbots
+### Installation Webbots
 
 Webots ist die Software zur Simulation des Nao Roboter.
 [Herstelleranleitung zur Installation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html)
@@ -58,10 +63,24 @@ Webots ist die Software zur Simulation des Nao Roboter.
           Hängt ab von: mesa-common-dev
   E: Unerfüllte Abhängigkeiten. Versuchen Sie »apt-get -f install« ohne Angabe eines Pakets (oder geben Sie eine     Lösung an).
   ``` 
-Dann hilft nur: ```  sudo apt-get -f install ```
+Dann hilft nur: `sudo apt-get -f install`
 Nachdem nun alle Abhängigkeiten installiert sind, kann der Installationsvorgang für Webots nochmals gestartet werden:
-```
-  $ sudo dpkg -i webots_8.2.1_amd64.deb
-```
+
+  `$ sudo dpkg -i webots_8.2.1_amd64.deb`
+
 Wenn keine weitere Fehlermeldung folgt, wurde das Programm erfolgreich installiert.
 Es kann über die Konsole oder das Programmverzeichnis gestartet werden.
+
+`$ webots`
+
+* Hinweis:
+  * Webots sollte im allgemeinen nicht mit `$ sudo webots` gestartet werden.
+  * Sollte Webots nicht starten oder in der Webots-Konsole eine Fehlermeldung zum Lizenzserver auftreten, dann kann man webots mit `$ sudo webots` ausführen um eine ausführlichere Fehlermeldung zu provozieren. Es öffent sich dann auch ein Wizzard zur Eingabe des Benutzerpassworts für den Lizenzserver.
+  * Sollten Verbinugsschwierigkeiten zum Lizenzserver auftreten, dann gibt es verschiedene Möglcihkeiten für Gründe und Lösungen:
+      1. Arbeitet man in einem Netz mit Proxy (z.B.: Hochschulnetz): Offiziell sollte das möglich sein und keine Probleme verursachen, jedoch aus eigener Erfahrung ist der Betrieb von Webots hinter einem Proxy nicht immer fehlerfrei.
+      1. Arbeitet man hinter einer Firewall: So siehe folgeden [Forumseintrag](https://www.cyberbotics.com/forum?message=6634) und die dazugehörige [Anleitung zur Firewallkonfiguration](https://www.cyberbotics.com/doc/guide/webots-license-system)
+      1. Arbeiten mit der Offlinelizenz: dazu siehe das [Forum](https://www.cyberbotics.com/forum?forum=5)
+
+* Empfehlung:
+Probleme werden minimiert, wenn man weder mit Proxy noch Firewall arbeitet, dann braucht man auch keine Offlinelizenz.
+Also das Arbeiten webots in einigen Hochschulnetzen kann sich als schwierig gestallten.
