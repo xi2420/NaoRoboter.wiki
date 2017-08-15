@@ -24,7 +24,7 @@
  
  Die Hersteller-Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf diese Anleitungen verwiesen.
 
-#### Choreographegen Rechte zur Installation.
+## Hinweise bei Installationsschwierigkeiten von Choregraphe
 
 Sollte nach ausführen von
 
