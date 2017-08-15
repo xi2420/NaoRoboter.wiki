@@ -9,7 +9,7 @@ Für eine stabile Nutzung der Simulationssoftware Nao sind die [Hersteller-Anfor
 Wer von den offiziell unterstützten Hardware-Software-Kombinationen abweicht muss mit Problemen rechnen.
 Gute Hinweise liefert das [Cyberbotics-Forum](https://www.cyberbotics.com/forum).
 
-Es lohnt sich das Forum im Vorfeld zu besuchen, um bekannte Fehler zu vermeiden.
+Es lohnt sich das [Cyberbotics-Forum](https://www.cyberbotics.com/forum) im Vorfeld zu besuchen, um bekannte Fehler zu vermeiden.
 User mit Webots-Lizenzen können in diesem Forum Hilfe erbitten. Aus eigener Erfahrung, kann bestätigt werden, dass schnell geantwortet wird.
 orfeld zu besuchen, um bekannte Fehler zu vermeiden. User mit Webots-Lizenzen können in diesem Forum Hilfe erbitten. Aus eigener Erfahrung, kann bestätigt werden, dass schnell geantwortet wird.
 
