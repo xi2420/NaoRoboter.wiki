@@ -9,33 +9,31 @@ Nach Download von Choreographe:
   1. Öffne eine Konsole
 
   1. Wechsle in das Verzeichnis, in dem der Download liegt. Bsp.: /home/user/Downloads
-  ```
-  cd /home/user/Downloads
-  ```
+
+  `$ cd /home/user/Downloads`
+
   1. Führe die Anleitung aus:
   [Anleitung zur Installation](http://doc.aldebaran.com/2-1/getting_started/installing.html)
-
-  * Hinweis
-  Sollte folgende Fehlermeldung auftreten, dann fehlen die nöti### Hersteller-Anleitung )
-Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf deren Anleitungen verwiesen.
+ 
+ Die Hersteller-Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf diese Anleitungen verwiesen.
 
 #### Choreographegen Rechte zur Installation.
 
-  ```
-  $ sudo choregraphe-suite-2.1.4.13-linux64-setup.run
-  sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found
-  ```
+Sollte nach ausführen von
+
+`$ sudo choregraphe-suite-2.1.4.13-linux64-setup.run`
+
+nachfolgende Meldung in der Konsole erscheinen,$ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run so ist die .run noch nicht ausführbar.
+
+ ` sudo: choregraphe-suite-2.1.4.13-linux64-setup.run: command not found`
  
   Nachfolgender Befehl setzt die Rechte der Datei choregraphe-suite-2.1.4.13-linux64-setup.run auf executabele, dh. die .run wird ausführbar.
 
-  ```
-  $ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run
-  ```
+  `$ chmod +x choregraphe-suite-2.1.4.13-linux64-setup.run`
 
   Der folgende Konsolenbefehl führt das Programm "choregraphe-suite-2.1.4.13-linux64-setup.run" aus.
-  ```
-  $ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run
-  ``` 
+
+  `$ sudo ./choregraphe-suite-2.1.4.13-linux64-setup.run`
   Nun öffnet sich der Installations Wizzard.
 
 ![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto1_choreographe.png)
@@ -65,10 +63,10 @@ Wenn im Installationswizzard kein eigener Installtionspfad angegeben wurde, find
 
 Dazu wechselt man beispielsweise in das Verzeichnis:
 
-`$ cd /opt/Aldebaran\ Robotics/Choregraphe\ Suite\ 2.1/`
+  `$ cd /opt/Aldebaran\ Robotics/Choregraphe\ Suite\ 2.1/`
 
-Und führt dann `uninstall*` aus:`$ 
+Und führt dann `uninstall*` aus:
 
-`$ ./uninstall`
+  `$ ./uninstall`
 
 
