@@ -29,6 +29,10 @@ Im Rahmen dieser Arbeit wurde mit der neuesten Webots-Version (8.6.0) gearbeitet
 `WARNING: naoqisim: The process crashed some time after starting successfully.`
 `WARNING: 'naoqisim' controller crashed.`
 
+* Hinweise zu den Anleitungen:
+   1. Hier werden alle Installationsschritte auf einem Linux-System beschrieben.
+   1. Vorangestellte "$" kennzeichnen Befehle die in der Konsole ausgefürt werden müssen.
+
 [Choreographe (De-)Installationsanleitung](choreographeInstallation)
 
 [Webots Installationsanleitung](webotsInstallation)
