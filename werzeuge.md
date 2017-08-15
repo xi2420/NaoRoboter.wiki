@@ -34,6 +34,6 @@ Im Rahmen dieser Arbeit wurde mit der neuesten Webots-Version (8.6.0) gearbeitet
 
 [Choreographe (De-)Installationsanleitung](choreographeInstallation)
 
-[Webots Installationsanleitung](webotsInstallation)
+[Webots (De-)Installationsanleitung](webotsInstallation)
 
 
