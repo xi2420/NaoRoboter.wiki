@@ -35,6 +35,12 @@ Der simulierte Webots-Roboter wird mit gestrichelten Linien dargestellt und trä
 
 In der obigen Abbildung, heißt der Rechner in diesem Beispiel "workstation" und da der simulierte Nao local auf dem selben Rechner läuft wie Choregraphe, hat er den Zusatz ".local".
 
+Über das grüne Play-Symbol in der Menüleiste (Siehe nachfolgende Abbildung) startet man die Simulation.
+
+![How to start simulation](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/StartSimulation.png)
+
+Nach Beginn der Simulation kann diese jederzeit durch das nun rote Stoppzeichen (rechts neben Startsymbol) gestoppt werden.
+
 
 
 
