@@ -6,10 +6,14 @@ Dies sind von Aldebaran vorimplementierte Haltungen aus denen heraus weitere Bew
 Am naheliegendsten schien es aus der "LyingBelly"-Haltung in den Vierfüßlerstand zu gelangen.
 Da aber die Programmierung und Simulation dieser Haltung fehlerhaft war, konnte hieraus keienerlei Weiterentwicklung stattfinden. Siehe dazu den [Simulationsmitschnitt](https://github.com/xi2420/NaoRoboter/).
 
-Um also in den Vierfüßlerstand zu genlangen wurde daraus folgend die "Crouch"-Haltung gewählt. Hier bei gelangt der Nao aus einer stehenden Haltung in eine hockende.
+Inspiriert durch einen [Simulationsmitschnitt auf Youtube](https://www.youtube.com/watch?v=hlWUQAEbpX0), kam man auf die Überlegung aus einer stehenden Position in den Vierfüßlerstand zu gelangen.
 
+Um den Aufprall des Naos aus dem [Simulationsmitschnitt](https://www.youtube.com/watch?v=hlWUQAEbpX0) zu reduzieren, um schäden am Roboter zu vermeiden, sollte die Fallhöhe reduziert werden. Deshalb wurde folglich die "Crouch"-Haltung gewählt. 
 
-### Umsetzung "Crouch Posture"
+//TODO Link zur MP4
+
+Hier bei gelangt der Nao aus einer stehenden Haltung in eine hockende.
+
 
 
 
