@@ -13,7 +13,8 @@
 
   1. Öffne eine Konsole
 
-  1. Wechsle in das Verzeichnis, in dem der Download liegt, zum Beispiel: `/home/user/Downloads`
+  1. Wechsle in das Verzeichnis, in dem der Download liegt, zum Beispiel: 
+`/home/user/Downloads`
 
   `$ cd /home/user/Downloads`
 
