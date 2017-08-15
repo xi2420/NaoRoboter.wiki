@@ -8,12 +8,32 @@ Da aber die Programmierung und Simulation dieser Haltung fehlerhaft war, konnte 
 
 Inspiriert durch einen [Simulationsmitschnitt auf Youtube](https://www.youtube.com/watch?v=hlWUQAEbpX0), kam man auf die Überlegung aus einer stehenden Position in den Vierfüßlerstand zu gelangen.
 
-Um den Aufprall des Naos aus dem [Simulationsmitschnitt](https://www.youtube.com/watch?v=hlWUQAEbpX0) zu reduzieren, um schäden am Roboter zu vermeiden, sollte die Fallhöhe reduziert werden. Deshalb wurde folglich die "Crouch"-Haltung gewählt. 
+Um den Aufprall des Naos aus dem [Simulationsmitschnitt](https://www.youtube.com/watch?v=hlWUQAEbpX0) zu reduzieren, um schäden am Roboter zu vermeiden, sollte die Fallhöhe reduziert werden. Deshalb wurde die Crouch-Haltung als Start-Posture gewählt.
 
-//TODO Link zur MP4
+Hier bei gelangt der Nao aus einer stehenden Haltung in eine hockende. [Simulationsmitschnitt zur Crouch-Haltung](https://raw.githubusercontent.com/xi2420/NaoRoboter/master/MP4/naoCrouch.mp4)
 
-Hier bei gelangt der Nao aus einer stehenden Haltung in eine hockende.
+Die Arme werden in der Crouch-Haltung nach vorne (bzw. vom Körper weg) gestreckt, um den Roboter abzufangen, sobald er sich nach vorne bäugt, um auf die Knie zu gelangen.
 
+
+## Die Entwicklungsumgebung Choregraphe
+
+Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
+
+Nachdem in der Webots-Konsole die nachfolgende Information erscheint, kann Choregraphe mit Webots verbunden werden.
+
+`[naoqisim] [I] 11281 core.naoqi: NAOqi is ready...`
+
+`[naoqisim] [I] 11126 DcmLostPlugin: End decrease stiffness`
+
+Über das grüne Verbindungssymbol (siehe nachfolgende Abbildung) oder `Ctr+Sht+C` öffnet sich der Verbindungsdialog.
+
+![Connect To Dialog in Choregraphe]( https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/ConnectionWithWebots.png)
+
+Über Doppelklick auf einen der gelisteten Nao-Roboter wird eine Verbindung zu diesem aufgemacht.
+
+Der simulierte Webots-Roboter wird mit gestrichelten Linien dargestellt und trägt standardmäßig den Namen des Rechners, auf dem die Simulation läuft.
+
+In der obigen Abbildung, heißt der Rechner in diesem "workstation" und da der simulierte Nao local auf dem selben Rechner läuft, wie Choregraphe, hat er den Zusatz ".local".
 
 
 
