@@ -1,3 +1,8 @@
+* Hinweise zu den Anleitungen:
+   1. Hier werden alle Installationsschritte auf einem Linux-System beschrieben.
+   1. Vorangestellte "$" kennzeichnen Befehle die in der Konsole ausgefürt werden müssen.
+
+
 ## Anleitung zur Registrierung und Installation von Choregraphe
 
 1. [Anleitung zur Registreirung](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software)
