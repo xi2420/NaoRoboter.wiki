@@ -3,6 +3,7 @@
 1. [Anleitung zur Registreirung](http://doc.aldebaran.com/2-1/dev/community_software.html#retrieving-software)
 
 Nach Download von Choreographe:
+
 2. Anleitung zur Installation
 
   1. Öffne eine Konsole
@@ -39,7 +40,7 @@ Die Anleitung sind sehr ausführlich und gut dokumentiert, daher wird hier auf d
 
 ![Installationswizzard Choreographe wurde gestartet](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto1_choreographe.png)
   
-  Mit betätigung der Schaöltfläche 'next' öffnet sich das Fenster zur Bestätigung der Nutzungsbedingungen.
+  Mit Betätigung der Schaltfläche 'next' öffnet sich das Fenster zur Bestätigung der Nutzungsbedingungen.
   Wie im nachfolgenden Bild zu sehen, müssen die Bedingungen akzeptiet und über die Schaltfäche 'next' bestätigt werden.
 
 ![Installationswizzard Choreographe accept agreement](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto2_choreographe.png)
@@ -56,4 +57,18 @@ Nach Beedingung der Installation kann mit 'finish' Choreographe gestartet werden
 
 ![starting Choreographe without license key, 90 days testversion](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/Bildschirmfoto6_choreographe.png)
 
- 
+nload von Choreographe: 2. Anleitung zur Installation
+
+## Anleitung zur Deinstallation von Choregraphe
+
+Wenn im Installationswizzard kein eigener Installtionspfad angegeben wurde, findet man im Verzeichnis `/opt/Aldebaran Robotics/Choregraphe Suite 2.1/` eine ausführbare Datei `uninstall*`, mit der Choregraph deinstalliert werden kann.
+
+Dazu wechselt man beispielsweise in das Verzeichnis:
+
+`$ cd /opt/Aldebaran\ Robotics/Choregraphe\ Suite\ 2.1/`
+
+Und führt dann `uninstall*` aus:`$ 
+
+`$ ./uninstall`
+
+
