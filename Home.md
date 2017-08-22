@@ -10,5 +10,4 @@
 
 [Der Nao bewegt sich](Umsetzung_Nao)
 
-[Link zu externer Dokumentation](doku)
 [Links zu externer Dokumentation](Externe_Links)
