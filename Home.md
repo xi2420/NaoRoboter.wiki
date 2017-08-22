@@ -2,8 +2,6 @@
 
 [Einleitung, Aufgabenbeschreibung und Abstract](Einleitung)
 
-[Alt: Vorbereitung, Installation und Hardware-Anforderungen](werzeuge)
-
 [Einrichten der Arbeitsumgebung, Installation und Hardware-Anforderungen](Arbeitsumgebung)
 
 [Herangehensweise und Umsetzung der Simulation](umsetzung)
