@@ -4,8 +4,6 @@
 
 [Einrichten der Arbeitsumgebung, Installation und Hardware-Anforderungen](Arbeitsumgebung)
 
-[Herangehensweise und Umsetzung der Simulation](umsetzung)
-
 [Herangehensweise und Umsetzung der Simulation](Umsetzung_Simulation)
 
 [Überblick: Umgang mit dem Nao](Nao)
