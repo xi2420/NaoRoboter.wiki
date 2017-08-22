@@ -5,6 +5,11 @@ Wie aus der [Hersteller-Anleitung](http://doc.aldebaran.com/2-1/nao/nao-turn-on.
 
 Der Bootprozess ist beendet sobald der Nao "OGNAK GNOUK" gesagt hat.
 
+## Nao-Webpage
+http://doc.aldebaran.com/2-1/nao/webpage_access.html#access-webpage-nao
 
 ## Laden des Nao
 http://doc.aldebaran.com/2-1/nao/battery-charging.html
+
+## Interaction mit dem Nao über Choregraphe
+
