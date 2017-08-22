@@ -1,7 +1,5 @@
 # Projektarbeit: Simulationsumgebung für Bewegungsabläufe des Roboters Nao
 
-[Alt: Einleitung, Aufgabenbeschreibung und Abstract](aufgabenstellung)
-
 [Einleitung, Aufgabenbeschreibung und Abstract](Einleitung)
 
 [Alt: Vorbereitung, Installation und Hardware-Anforderungen](werzeuge)
