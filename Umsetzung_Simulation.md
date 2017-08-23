@@ -1,9 +1,9 @@
 ## Bewegungsablauf
 
-Es gibt so genannte ["Predefined Postures"](http://doc.aldebaran.com/2-1/family/robots/postures_robot.html). 
+Es gibt so genannte [Predefined Postures](http://doc.aldebaran.com/2-1/family/robots/postures_robot.html). 
 Dies sind von Aldebaran vorimplementierte Haltungen aus denen heraus weitere Bewegungen programmiert werden können.
 
-Am naheliegendsten schien es aus der "LyingBelly"-Haltung in den Vierfüßlerstand zu gelangen.
+Am naheliegendsten schien es aus der LyingBelly-Haltung in den Vierfüßlerstand zu gelangen.
 Da aber die Programmierung und Simulation dieser Haltung fehlerhaft war, konnte hieraus keienerlei Weiterentwicklung stattfinden. Siehe dazu den [Simulationsmitschnitt](https://github.com/xi2420/NaoRoboter/).
 
 Inspiriert durch einen [Simulationsmitschnitt auf Youtube](https://www.youtube.com/watch?v=hlWUQAEbpX0), kam man auf die Überlegung aus einer stehenden Position in den Vierfüßlerstand zu gelangen.
@@ -12,10 +12,16 @@ Um den Aufprall des Naos aus dem [Simulationsmitschnitt](https://www.youtube.com
 
 Hier bei gelangt der Nao aus einer stehenden Haltung in eine hockende. [Simulationsmitschnitt zur Crouch-Haltung](https://raw.githubusercontent.com/xi2420/NaoRoboter/master/MP4/naoCrouch.mp4)
 
-Die Arme werden in der Crouch-Haltung nach vorne (bzw. vom Körper weg) gestreckt, um den Roboter abzufangen, sobald er sich nach vorne bäugt, um auf die Knie zu gelangen.
+Danach werden die Arme in der Crouch-Haltung nach vorne (bzw. vom Körper weg) gestreckt, um den Roboter abzufangen, sobald er sich nach vorne beugt, um auf die Knie zu gelangen.
 
+Nach dem eine stabile Vierfüßler-Position eingenommen wurde, soll die Vorwärtsbewegung erfolgen.
+Inspiration für die umgesetzte Krabbelbewegung kamen aus einigen Youtube-Videos:
 
-## Die Entwicklungsumgebung Choregraphe
+* [Humanoid robot NAO crawling](https://www.youtube.com/watch?v=HKSqMgZHlRY)
+* [Nao crawling](https://www.youtube.com/watch?v=hlWUQAEbpX0)
+* [Crawling Nao robot learned by cpg-actor-critic](https://www.youtube.com/watch?v=6CtKSDQV9sw)
+
+## Implementierung und Simulation
 
 Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
 
