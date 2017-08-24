@@ -57,3 +57,6 @@ Versioniert wurde diese Arbeit lokal mit Git und global auf Github.
 
 Die Dokumentation erfolgte in dem dazugehörigen GitHub-Wiki.
 
+Da es sich hierbei um eine Projektarbeit handelt, wurde die Dokumenation im GitHub-Wiki als Ausarbeitung gewertet. Hierfür wurden die Markdown-Dateien des GitHub-Wikis zu PDf-Dateien konvertiert.
+
+Dazu gibt es eine [Anleitung](https://github.com/xi2420/NaoRoboter/wiki/gitCheatSheet), wie das getan wurde, sowie eine kleine Übersicht im Umgang mit Git und GitHub.
