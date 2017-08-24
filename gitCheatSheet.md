@@ -56,12 +56,18 @@ Eine Ausführliche Dokumentation für Markdown findet sich auf [markdown.de](htt
 
 ## GitHub-Wiki zu PDF
 
-Möchte man die Markdown-Dateien eines GitHub-Wikis zu PDf-Dateien konvertieren, so gibt es unterschiedliche Möglichkeiten.
+Da es sich hierbei um eine Projektarbeit handelt, wurde die Dokumenation im GitHub-Wiki als Ausarbeitung gewertet.
+Hierfür wurden die Markdown-Dateien des GitHub-Wikis zu PDf-Dateien konvertiert.
 
-Unter Linux/OS X ist die einfachste Möglichkeit die Nutzung von [Pandoc](https://pandoc.org/).
-Eine Software mit der fast beliebige Formate in LaTeX, PDF und andere Formate überfürt werden können.
+Im Rahmen dieser Arbeit wurde mit einem Linux-System gearbeitet, deshalb wird hier nur der generelle Vorgang für Linux beschrieben. Es wird darauf verzichtet zu erklären wie dies unter anderen Betriebsystem getan wird.
 
-Da die Nutzung sehr einfach ist und beim Entwickler auch sehr gut dokumentiert ist, wird hier lediglich auf die Anleitungen des Entwicklers verwiesen:
+Unter Linux ist die einfachste Möglichkeit Markdown-Dateien in PDFs zu konvertieren, die Nutzung von [Pandoc](https://pandoc.org/), eine Software mit der fast beliebige Formate in LaTeX, PDF und andere Formate überführen kann.
+
+Pandoc kann beliebige Markdown-Dateien (nicht nur GitHubWiki) mit Hilfe von LaTeX zu PDf-Dateien umwandeln.
+
+Genutzt wurde im Rahmen der Arbeit folgende ausführlliche [Anleitung zum Umwandeln von GitHub-Wiki-Seiten zu PDF-Dateien mit Pandoc](https://gist.github.com/rogersachan/40e4f69439b26e1f096f8c91e98b1dee).
+
+Für die generelle und allgemeine Nutzung von Pandoc sei hier auf die offizielle Dokumentation verwiesen:
 
 * [Installations-Anleitung](https://pandoc.org/installing.html)
 * [Demos und Beispiele](https://pandoc.org/demos.html)
