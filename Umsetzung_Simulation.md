@@ -21,15 +21,28 @@ Inspiration für die umgesetzte Krabbelbewegung kamen aus einigen Youtube-Videos
 * [Nao crawling](https://www.youtube.com/watch?v=hlWUQAEbpX0)
 * [Crawling Nao robot learned by cpg-actor-critic](https://www.youtube.com/watch?v=6CtKSDQV9sw)
 
-## Implementierung und Simulation
+## Simulationsumgebung und Verbinden mit Choregraphe
+
+Im Ramen dieser Arbeit wird die Implementierung mit Webots PRO simuliert, bevor die Implementierung auf den Nao übertragen wird.
+
+Theoretisch sind auch andere Simulationsumgebungen denkbar, siehe hierfür die [Simulators SDK](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
 
 Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
+
+Damit NAOqi und Choregraphe miteinander kommunizieren können, muss die Simulation zuerst in Webots gestartet werden.
+Dies geschieht, falls es nicht schon automatisch beim Start passiert ist, durch das betätigen des Start-Pfeils, wie in der nachfolgenden Abbildungen dargestellt.
+
+TODO
 
 Nachdem in der Webots-Konsole die nachfolgende Information erscheint, kann Choregraphe mit Webots verbunden werden.
 
 `[naoqisim] [I] 11281 core.naoqi: NAOqi is ready...`
 
 `[naoqisim] [I] 11126 DcmLostPlugin: End decrease stiffness`
+
+Bis diese Meldung kommt, kann gelegentlich etwas Zeit vergehen. 
+Geduld, ein neustart des Programms verzögert das Problem nur, es ändert nichts.
+Im Rahmen der Arbeit konnte nicht geklärt werden, wodurch diese Verzögerung eintraten.
 
 Über das grüne Verbindungssymbol (siehe nachfolgende Abbildung) oder `Ctr+Sht+C` öffnet sich der Verbindungsdialog.
 
@@ -46,6 +59,8 @@ In der obigen Abbildung, heißt der Rechner in diesem Beispiel "workstation" und
 ![How to start simulation](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/StartSimulation.png)
 
 Nach Beginn der Simulation kann diese jederzeit durch das nun rote Stoppzeichen (rechts neben Startsymbol) gestoppt werden.
+
+
 
 
 
