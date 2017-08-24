@@ -1,0 +1,71 @@
+## Kleines Git-1-mal-1
+
+Nun folgt eine **kleine** Übersicht, der am häufigsten genutzten Git-Befehle, die zur Nutzung von Git mit GitHub nützlich sein könnte.
+
+Hier wird nicht die Grundidee und -Arbeitsweise von Git erklärt. Das hier ist lediglich als kleines Cheat-Sheet gedacht.
+Wer mal kurz eine Befehl nachschlagen will, muss dann nicht googlen, sondern findet das hier im Folgenden Aufgelistet.
+
+Wer jedoch gerne mal verstanden haben will, wie Git funktioniert, dem empfehle ich den Vortag: TODO
+
+### Klonen eines GitHub Projektes
+
+### Statusabfrage
+
+$ git status
+
+### Add und Commit
+
+### Anlegen eines Branchs
+
+### Merge
+
+### Klonen eines GitHub Projektes
+
+### Statusabfrage
+
+### Push und Pull
+
+### 
+
+## GitHub-Wiki
+
+Für GitHub-Wikis, können die oben genannten Git-Befehle zur Versionierung und lokalem Bearbeiten Eins zu Eins übernommen werden.
+
+Lediglich beim Klonen muss auf die Endung .wiki geachtet werden.
+
+* Beispiel:
+  URL zum GitHub-Projekt: 
+  `https://github.com/xi2420/NaoRoboter.git`
+  Dann findet man das dazugehörige Wiki, falls es angelegt wurde unter:
+  `https://github.com/xi2420/NaoRoboter.wiki.git`
+  
+  TODO: screenshot
+
+Handelt es sich um ein Wiki, in Markdown-Syntax, so hat man nun nach dem Klonen ein Verzeichnis, in dem sich Markdown-Dateien befinden, die durch beliebige Texteditoren bearbeitet werden können.
+
+Markdown ist die Standard Syntax. Diese kann auf GitHub geändert werden, siehe Screenshot:
+
+TODO
+
+
+Schnelle Hilfe gibt es per Klick auf die Schaltfläche "Help" in GitHub:
+
+TODO: Screenshot
+
+Eine Ausführliche Dokumentation für Markdown findet sich auf [markdown.de](http://markdown.de/)
+
+## GitHub-Wiki zu PDF
+
+Möchte man die Markdown-Dateien eines GitHub-Wikis zu PDf-Dateien konvertieren, so gibt es unterschiedliche Möglichkeiten.
+
+Unter Linux/OS X ist die einfachste Möglichkeit die Nutzung von [Pandoc](https://pandoc.org/).
+Eine Software mit der fast beliebige Formate in LaTeX, PDF und andere Formate überfürt werden können.
+
+Da die Nutzung sehr einfach ist und beim Entwickler auch sehr gut dokumentiert ist, wird hier lediglich auf die Anleitungen des Entwicklers verwiesen:
+
+* [Installations-Anleitung](https://pandoc.org/installing.html)
+* [Demos und Beispiele](https://pandoc.org/demos.html)
+* [Link zur FAQ](https://pandoc.org/faqs.html)
+* [Online-Dokumentation](https://pandoc.org/MANUAL.html)
+
+
