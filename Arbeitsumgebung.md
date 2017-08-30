@@ -21,23 +21,10 @@ Programmiert wird der Nao über die Programmierumgebung Choregraphe.
 
 TODO
 
-Auch Aldebaran bietet Hilfestellung bei Schwierigkeiten.
+Aldebaran bietet Hilfestellung bei Schwierigkeiten.
 So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.html) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
 
-Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on- und Sprachausgaben koordiniert.
-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
-
-
-[Choreographe (De-)Installationsanleitung](choreographeInstallation)
-
-[Webots (De-)Installationsanleitung](webotsInstallation)
-ml) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
-
-Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
-
-So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.html) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
-
-Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
+Wer ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
 
 Im Anhang finden sich [Anleitungen zur (De-)Installation von Choregrahe](choreographeInstallation)
 
