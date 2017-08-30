@@ -36,7 +36,6 @@ Zur Erfüllung dieser Aufgabe, wurden Teilaufgaben identifiziert und in einen Re
 
 1. Implemeniterung und Simulation des Bewegungsablaufs.
 
-1. Dokumentation der Implementierung und Herangehensweise.
 
 
 
