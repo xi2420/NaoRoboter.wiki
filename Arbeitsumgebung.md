@@ -6,7 +6,7 @@ Im Nachfolgenden soll ein Überblick geschaffen werden, welche Komponenten zum E
 ## Der Nao
 
 Die Firma "Aldebaran Robotics" stellte 2006 zum ersten mal den kleinen humanoiden Roboter Nao vor.
-Technische Details und der Umgang mit dem Roboter werden im Kapitel "Umgang mit dem Nao" beschrieben.
+Die für diese Arbeit notwendigen technischen Details und der Umgang mit dem Roboter werden im Kapitel Umgang mit dem Nao](https://github.com/xi2420/NaoRoboter/wiki/Nao) beschrieben.
 
 Sowohl die Software für den Roboter, die Programmierumgebung Choregraphe als auch die Simulationssoftware Webots Pro sind beim Roboter-Hersteller Alderdenbaran Robotics erhältlich.
 
