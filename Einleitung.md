@@ -1,25 +1,44 @@
 # Abstract
 
-Der Nao Roboter wurde von der Firma "Aldebaran" für schulische und Forschungszwecke entwickelt. Gesteuert werden kann er durch Sprachbefehle oder durch zuvor programmierte Befehle.
+Die Firma "Aldebaran Robotics" stellte 2006 zum ersten mal den kleinen humanoiden Roboter Nao vor.
+Dieser Roboter wurde für schulische und Forschungszwecke entwickelt und ist mittlerweile in weiteren Versionen erhältlich.
 
-Dem Nao Roboter liegt eine Programmierumgebung bei, welche neben der klassischen Programmnierung, eine Programmierung/Bewegungssteuerung in einer simulierten Umgebung ermöglicht.
+Dem Nao Roboter liegt eine Programmierumgebung bei, welche neben der scriptbasierten Programmnierung, eine grafische Programmierung bzw. Bewegungssteuerung in einer simulierten Umgebung ermöglicht.
 
-Zielsetzung der Arbeit ist hierbei eine genaue Analyse der Simulationsumgebung auf Programmiermöglichkeiten unter der Analyse der Unterschiede zwischen Simulation und Einsatz in der realen Umgebung.
-Zielsetzung ist hierbei die Simmulation und Implementierunf des Bewegungsablaufs "Krabbeln".
+Ziel dieser Arbeit ist die Simmulation und Implementierung des Bewegungsablaufs "Krabbeln". 
+Hierbei soll ein Bewegungsablauf definiert werden, dieser simuliert und später durch den Nao ausgeführt werden.
 
-Die dabei erhaltenen Ergebnisse sollen in einer detailierten Dokumentaation festegehalten und durch ein abschließendes Fazit ergänzt werdem.
+Diese Arbeit soll als Grundlage weiterer Seminar-/Projekt- und Abschlussarbeiten dienen.
+Dabei soll das zukünftige Einarbeiten mit dem Nao erleichtert und eine Basis geschaffen werden, auf welcher über ein neuronales Netz dem Nao ein Bewegungsablauf, wie das Krabbeln antrainiert werden kann. 
+
+Die dabei erhaltenen Erkentnisse und Ergebnisse sollen in einer detailierten Dokumentation festegehalten und durch ein abschließendes Fazit ergänzt werden.
 
 ## Einführung
 
-Laut eines Autonome-Systeme-Labor-Protokolls aus dem Wintersemester 2014 hat die Hochschule Karlsruhe für Technik und Wirtschaft im Dezember 2014 eine Nao Roboter für Forschungszwecke und Studienarbeiten angeschafft.
-Aufgabe des genannten Labors war für folgende Seminar-/Projekt- und Abschlussarbeiten die Analyse der Simulationsumgebung und der Möglichkeiten des Roboters Nao.
+Laut eines Autonome-Systeme-Labor-Protokolls aus dem Wintersemester 2014 war die Aufgabe des besagtes Labors für folgende Seminar-/Projekt- und Abschlussarbeiten die Analyse der Simulationsumgebung und der Möglichkeiten des Roboters Nao.
 
-Der Nao Roboter wurde von der Firma "Aldebaran" für schulische und Forschungszwecke entwickelt. Gesteuert werden kann er durch Sprachbefehle oder durch zuvor programmierte Befehle. Dem Roboter liegt eine Programmierumgebung bei, welche neben der klassischen Programmierung, eine Programmierung/Bewegungssteuerung in einer simulierten Umgebung ermöglicht. 
+Seit 2014 gab es Weiterentwicklungen sowohl bei der Programmier-/Simulationsumgebung als auch am Roboter, selbst.
+
+TODO
 
 ## Aufgabenanalyse
 
-Installation und Inbetriebnahme der Arbeitsumgebung (Choregraphe, Webots PRO, github).
-Erstellung einer Detailierten Anwenderdokumentation zur Beschreibung der Verwenundung und Installation der Arbeitsumgebungen.
+Ziel dieser Arbeit ist die Simmulation und Implementierung des Bewegungsablaufs "Krabbeln". 
+Hierbei soll ein Bewegungsablauf definiert werden, dieser simuliert und später durch den Nao ausgeführt werden.
+
+Zur Erfüllung dieser Aufgabe, wurden Teilaufgaben identifiziert und in einen Reihenfolge gebracht:
+
+1. Installation und Inbetriebnahme der Arbeitsumgebung (Choregraphe, Webots PRO, github).
+
+1. Erstellung einer Detailierten Anwenderdokumentation zur Verwenundung und Installation der Arbeitsumgebung.
+
+1. Definition des Bewegungsablaufs.
+
+1. Implemeniterung und Simulation des Bewegungsablaufs.
+
+1. Dokumentation der Implementierung und Herangehensweise.
+
+
 
 
 
