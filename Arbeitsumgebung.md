@@ -3,7 +3,7 @@
 Die Arbeitsumgebung im Rahmen dieser Projektarbeit besteht aus verschiedenem Hardware- und Software-Komponenten.
 Im Nachfolgenden soll ein Überblick geschaffen werden, welche Komponenten zum Einsatz kamen und was dabei beachtet werden muss.
 
-# Der Nao
+## Der Nao
 
 Die Firma "Aldebaran Robotics" stellte 2006 zum ersten mal den kleinen humanoiden Roboter Nao vor.
 Technische Details und der Umgang mit dem Roboter werden im Kapitel "Umgang mit dem Nao" beschrieben.
@@ -13,6 +13,50 @@ Sowohl die Software für den Roboter, die Programmierumgebung Choregraphe als au
 Im Rahmen dieser Arbeit wird mit der **NAOqi Version 2.1x** gearbeitet, Implementierung und Simulation erfolgen auf einem **Linux-System**, Ubuntu 16.04 LTS.
 
 Eine Registrierung mit einer E-Mailadresse ist notwendig, um im Softwareshop die Softwarepakete und kostenlosen Testlizenzen zu erhalten. Softwarepakete gibt es sowohl für Linux, Windows als auch für OS X Systeme.
+
+
+## Die Programmierumgebung Choregraphe
+
+Programmiert wird der Nao über die Programmierumgebung Choregraphe 
+Auch Aldebaran bietet Hilfestellung bei Schwierigkeiten.
+So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.ht## Die Programmierumgebung Choregraphe
+
+Programmiert wird der Nao über die Programmierumgebung Choregraphe 
+Auch Aldebaran bietet Hilfestellung bei Schwierigkeiten.
+So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.html) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
+
+Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
+
+* Hinweis:
+Aldebaran bietet einen Webots-Download an, der nicht dem aktuellsten Webots-Version entspricht.
+Grund hierfür, ist eine mögliche noch nicht fehlerfreie Kommunikation zwischen Choregraphe und Webots Pro.
+Dieser Hinweis stammt aus dem Webots-Forum, dort wird darauf hingewiesen, dass die Fehlerwahrscheinlichkeit geringer ist, wenn man die von Aldebaran angebotene Version installiert.
+
+Im Rahmen dieser Arbeit wurde mit der **neuesten Webots-Version (8.6.0)** gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot des Rechners gelöst oder umgangen werden.
+
+`WARNING: naoqisim: The process crashed some time after starting successfully.`
+`WARNING: 'naoqisim' controller crashed.`
+
+[Choreographe (De-)Installationsanleitung](choreographeInstallation)
+
+[Webots (De-)Installationsanleitung](webotsInstallation)
+ml) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
+
+Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
+
+* Hinweis:
+Aldebaran bietet einen Webots-Download an, der nicht dem aktuellsten Webots-Version entspricht.
+Grund hierfür, ist eine mögliche noch nicht fehlerfreie Kommunikation zwischen Choregraphe und Webots Pro.
+Dieser Hinweis stammt aus dem Webots-Forum, dort wird darauf hingewiesen, dass die Fehlerwahrscheinlichkeit geringer ist, wenn man die von Aldebaran angebotene Version installiert.
+
+Im Rahmen dieser Arbeit wurde mit der **neuesten Webots-Version (8.6.0)** gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot des Rechners gelöst oder umgangen werden.
+
+`WARNING: naoqisim: The process crashed some time after starting successfully.`
+`WARNING: 'naoqisim' controller crashed.`
+
+[Choreographe (De-)Installationsanleitung](choreographeInstallation)
+
+[Webots (De-)Installationsanleitung](webotsInstallation)
 
 ## Die Simulationsumgebung Webots Pro
 
@@ -68,49 +112,6 @@ Gute Hinweise zur unterstützter Hardware und geläufigen Problemen liefert das 
 Es lohnt sich das [Cyberbotics-Forum](https://www.cyberbotics.com/forum) im Vorfeld zu besuchen, um bekannte Fehler zu vermeiden.
 
 User mit Webots-Lizenzen können in diesem Forum Hilfe erbitten. Aus eigener Erfahrung, kann bestätigt werden, dass schnell geantwortet wird.
-
-## Die Programmierumgebung Choregraphe
-
-Programmiert wird der Nao über die Programmierumgebung Choregraphe 
-Auch Aldebaran bietet Hilfestellung bei Schwierigkeiten.
-So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.ht## Die Programmierumgebung Choregraphe
-
-Programmiert wird der Nao über die Programmierumgebung Choregraphe 
-Auch Aldebaran bietet Hilfestellung bei Schwierigkeiten.
-So gibt es beispielsweise eine Seite, die [bekannte Probleme mit Choregraphe](http://doc.aldebaran.com/2-1/software/choregraphe/troubleshooting.html) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
-
-Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
-
-* Hinweis:
-Aldebaran bietet einen Webots-Download an, der nicht dem aktuellsten Webots-Version entspricht.
-Grund hierfür, ist eine mögliche noch nicht fehlerfreie Kommunikation zwischen Choregraphe und Webots Pro.
-Dieser Hinweis stammt aus dem Webots-Forum, dort wird darauf hingewiesen, dass die Fehlerwahrscheinlichkeit geringer ist, wenn man die von Aldebaran angebotene Version installiert.
-
-Im Rahmen dieser Arbeit wurde mit der **neuesten Webots-Version (8.6.0)** gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot des Rechners gelöst oder umgangen werden.
-
-`WARNING: naoqisim: The process crashed some time after starting successfully.`
-`WARNING: 'naoqisim' controller crashed.`
-
-[Choreographe (De-)Installationsanleitung](choreographeInstallation)
-
-[Webots (De-)Installationsanleitung](webotsInstallation)
-ml) listet und [Tutorials](http://doc.aldebaran.com/2-1/software/choregraphe/tutos/index.html), die einen schnellen Einstieg in die Arbeitsumgebung bieten.
-
-Wer an ein konkretes und einfachen Beispiel sucht, kann sich auf [Youtube](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2) von Schülern erklären lassen, wie man bspw. mit Timelineboxen den Nao bewegt oder wie man Bewegung und Sprachausgaben koordiniert.
-
-* Hinweis:
-Aldebaran bietet einen Webots-Download an, der nicht dem aktuellsten Webots-Version entspricht.
-Grund hierfür, ist eine mögliche noch nicht fehlerfreie Kommunikation zwischen Choregraphe und Webots Pro.
-Dieser Hinweis stammt aus dem Webots-Forum, dort wird darauf hingewiesen, dass die Fehlerwahrscheinlichkeit geringer ist, wenn man die von Aldebaran angebotene Version installiert.
-
-Im Rahmen dieser Arbeit wurde mit der **neuesten Webots-Version (8.6.0)** gearbeitet, da es am wenigsten Probleme mit der Hardware gab. Gelegentliche oder regelmäßige Naoqisim-Abstürze konnten mit reboot des Rechners gelöst oder umgangen werden.
-
-`WARNING: naoqisim: The process crashed some time after starting successfully.`
-`WARNING: 'naoqisim' controller crashed.`
-
-[Choreographe (De-)Installationsanleitung](choreographeInstallation)
-
-[Webots (De-)Installationsanleitung](webotsInstallation)
 
 ## Versionsverwaltung und Dokumentation
 
