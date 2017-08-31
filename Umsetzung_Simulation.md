@@ -33,7 +33,7 @@ Theoretisch sind auch andere Simulationsumgebungen denkbar, siehe hierfür die [
 
 Generell kann mit Webots Pro mehr als nur ein Nao simuliert werden und es können ganze Landschaftsaufbauten modeliert werden, in denen sich beliebige und beliebig viele Roboter bewgen lassen.
 
-Um einen einzelnen Nao Roboter zu simulieren, sucht man, wie in der [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html) beschrieben unter File -> Open Sample World... -> robots/aldebaran/nao.wbt
+Um einen einzelnen Nao Roboter zu simulieren, sucht man, wie in der [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html) beschrieben unter F`ile -> Open Sample World... -> robots/aldebaran/nao.wbt`
 
 Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
 
@@ -76,11 +76,13 @@ Nach Beginn der Simulation kann diese jederzeit durch das nun rote Stoppzeichen 
 
 Bewegungen werden im Rahmen dieser Arbeit in Choregraphe grafisch Programmiert.
 
-Eine kurze Einführung, wie das geht, findet man im [Internet](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2).
+Eine kurze Einführung anhand eines einfachen Beispiels, findet man im [Internet](https://www.youtube.com/watch?v=Cci7SW0GZHs&list=PLhP1xO_lh8mR93uf4k6_on-qcJRHpgtT2).
 
-Im Nachfolgenden, werden die verwendeten Boxen und ihre Funktionen beschrieben.
+Im Nachfolgenden, werden die verwendeten Boxen, wie sie eingebunden werden und ihre Funktionen beschrieben.
 
-Für die oben beschriebene Crouch-Haltung findet man, wie im nachfolgender Abbildung gezeigt, im Fenster Box libaries -> advances -> Motions die "Goto Posture"-Box.
+Für die oben beschriebene Crouch-Haltung findet man, wie im nachfolgender Abbildung gezeigt, im Fenster 
+`Box libaries -> advances -> Motions `
+die "Goto Posture"-Box.
 
 ![Go To Posture](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/gotoposture.png)
 
@@ -97,7 +99,7 @@ Wichtige Besonderheiten, dieser "Goto Posture"-Box, die hier genutzt werden:
   1. Webots kann den Bewegungsablauf bis zur gewünschten Haltung nicht immer simulieren.
      In diesem Fall, ist das nicht problematisch, da die "Goto Posture"-Box zu Beginn des implementierten Bewegungsablaufes verwendet wird. Ein Neustart der Simulation und ein erneutes Verbinden mit Choregraphe reicht um die vollständige Simulation des Bewegungsablaufs neuzustarten.
    
-  1. Sehr selten kann es passieren, dass der Nao beim Berechnen des Bewegungsablaufs von der beliebigen Startposition in die gewünschte Haltung länger braucht oder sogar keinen Bewegungsablauf findet. Dies kann behoben werden, in dem der Nao bewegt (hin gesetzt/gelegt) und die Programmübertragung neu gestartet wird. Siehe hierzu das Kapitel "Verbinden von Choregraphe und Nao"
+  1. Es kann passieren, dass der Nao beim Berechnen des Bewegungsablaufs von der beliebigen Startposition in die gewünschte Haltung länger braucht oder sogar keinen Bewegungsablauf findet. Dies kann behoben werden, in dem der Nao bewegt (hin gesetzt/gelegt) und die Programmübertragung neu gestartet wird. 
 
 
 ![edit Posture](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/editPosture.png)
