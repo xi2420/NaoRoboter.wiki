@@ -1,5 +1,6 @@
 # Implementierung und Simulation
-TODO
+
+Im nachfolgenden Kapitel wird der Bewegungsablauf definiert, so wie der Simulationsvorgang und die Implementierung beschrieben.
 
 ## Der Bewegungsablauf
 
@@ -30,12 +31,20 @@ Im Rahmen dieser Arbeit wird die Implementierung mit Webots Pro simuliert, bevor
 
 Theoretisch sind auch andere Simulationsumgebungen denkbar, siehe hierfür die [Simulators SDK](http://doc.aldebaran.com/2-1/simulators/simulator_index.html)
 
+Generell kann mit Webots Pro mehr als nur ein Nao simuliert werden und es können ganze Landschaftsaufbauten modeliert werden, in denen sich beliebige und beliebig viele Roboter bewgen lassen.
+
+Um einen einzelnen Nao Roboter zu simulieren, sucht man, wie in der [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html) beschrieben unter File -> Open Sample World... -> robots/aldebaran/nao.wbt
+
 Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
 
 Damit die NAOqi und Choregraphe miteinander kommunizieren können, muss die Simulation zuerst in Webots gestartet werden.
-Dies geschieht, falls es nicht schon automatisch beim Start passiert ist, durch das betätigen des Start-Pfeils, wie in der nachfolgenden Abbildungen dargestellt.
 
-TODO
+Dies geschieht, falls es nicht schon automatisch beim Start passiert ist, durch das betätigen des Start-Pfeils, wie in der nachfolgenden Abbildungen dargestellt. 
+
+Die Schaltfläche mit den zwei rotierenden Pfeilen als Icon, dient zum Neustart der Simulation.
+
+
+![start Simulation](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/WebotsSimulationPaused.png)
 
 Nachdem in der Webots-Konsole die nachfolgende Information erscheint, kann Choregraphe mit Webots verbunden werden.
 
@@ -98,11 +107,8 @@ Dabei sind, wie in der folgenden Abbildung zu sehen, die schwarzen Dreiecke die 
 
 ![connecting boxes](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/choregraphConnectingBoxes.png)
 
-Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können.
+Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können. Mit so genannten "Behavior layers", lassen sich diese Keyframes zeitgleich ausgeführt werden, siehe dazu auch das Kapitel "Ausblick".
 
-
-In der Timelinebox, werden oben in der Zeitleiste, Frames eingeführt, in der die Bewegungen definiert werden.
-Eine anschauliche und ausführliche Anleitung, wie das geht, findet man auf Youtube.
 
 
 
