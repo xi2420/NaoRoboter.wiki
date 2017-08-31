@@ -107,7 +107,9 @@ Dabei sind, wie in der folgenden Abbildung zu sehen, die schwarzen Dreiecke die 
 
 ![connecting boxes](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/choregraphConnectingBoxes.png)
 
-Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können. Mit so genannten "Behavior layers", lassen sich diese Keyframes zeitgleich ausgeführt werden, siehe dazu auch das Kapitel "Ausblick".
+Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können. Mit so genannten "Behavior layers", lassen sich diese Keyframes zeitgleich ausführen, siehe dazu auch das Kapitel "Ausblick".
+
+
 
 
 
