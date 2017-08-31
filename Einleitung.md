@@ -13,14 +13,6 @@ Dabei soll das zukünftige Einarbeiten mit dem Nao erleichtert und eine Basis ge
 
 Die dabei erhaltenen Erkentnisse und Ergebnisse sollen in einer detailierten Dokumentation festegehalten und durch ein abschließendes Fazit ergänzt werden.
 
-## Einführung
-
-Laut eines Autonome-Systeme-Labor-Protokolls aus dem Wintersemester 2014 war die Aufgabe des besagtes Labors für folgende Seminar-/Projekt- und Abschlussarbeiten die Analyse der Simulationsumgebung und der Möglichkeiten des Roboters Nao.
-
-Seit 2014 gab es Weiterentwicklungen sowohl bei der Programmier-/Simulationsumgebung als auch am Roboter, selbst.
-
-TODO
-
 ## Aufgabenanalyse
 
 Ziel dieser Arbeit ist die Simmulation und Implementierung des Bewegungsablaufs "Krabbeln". 
