@@ -6,10 +6,14 @@ Wie aus der [Hersteller-Anleitung](http://doc.aldebaran.com/2-1/nao/nao-turn-on.
 Der Bootprozess ist beendet sobald der Nao "OGNAK GNOUK" gesagt hat.
 
 ## Nao-Webpage
-http://doc.aldebaran.com/2-1/nao/webpage_access.html#access-webpage-nao
+
+Über eine WLAN Verbindung hostet der Nao eine [Webpage](http://doc.aldebaran.com/2-1/nao/webpage_access.html#access-webpage-nao), über welche der Nao per Klick gebootet oder ausgeschaltet werden kann und über welche man den Ladestand des Akkus erhält.
 
 ## Laden des Nao
-http://doc.aldebaran.com/2-1/nao/battery-charging.html
 
-## Interaction mit dem Nao über Choregraphe
+Den Akkustand erfährt man über die [Nao-Webpage](http://doc.aldebaran.com/2-1/nao/webpage_access.html#access-webpage-nao). Die [Anleitung zum Laden des besagten Akkus](http://doc.aldebaran.com/2-1/nao/battery-charging.html), enthält unter anderem nützlich Informationen zum Batterietausch.
+
+Liegt der Akku-Ladestand unter 40%, so informiert der Nao seine Umgebung via Sprachausgabe darüber.
+Ist der Ladestand zu niedrig, informiert er auch darüber und das dass er sich nun abschaltet.
+
 
