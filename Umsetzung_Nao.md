@@ -1,6 +1,6 @@
 # Ergebnis: Umsetzung am Nao
 
-Im Folgenden wird erklärt wie Nao und Choregraphe verbunden werden.
+Im Folgenden wird erklärt wie Nao und Choregraphe verbunden werden und das Projektergebnis wird vorgestellt.
 
 ## Marvin krabbelt!
 
