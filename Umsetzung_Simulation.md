@@ -110,37 +110,8 @@ Dabei sind, wie in der folgenden Abbildung zu sehen, die schwarzen Dreiecke die 
 
 Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können. Mit so genannten "Behavior layers", lassen sich diese Keyframes zeitgleich ausgeführt werden, siehe dazu auch das Kapitel "Ausblick".
 
-## Simulation vs. Realität
-
-Im folgenden werden die im Rahmen dieser Arbeit aufgetretenen Abweichungen zwischen der Simulation und der Ralität analysiert und die darausfolgenden Konsequenzen beschrieben uund erklärt.
-
-Wie bereits beschrieben Webots kann den Bewegungsablauf bis zur gewünschten "Predefined Posture" nicht immer simulieren. Die LyingBelly-Haltung konnte beispielsweise gar nicht simuliert werden. 
-Ein Eigenversuch bestätigte, dass der Nao dennoch dazu in der Lage ist, diese Haltungen ein zu nehmen.
-
-Eine weitere Schwierigkeit ergab sich beim Strecken der Füße, nachdem der simulierte Nao im Viefüßlerstand angekommen ist. In der Simulation, standen sich die Füße im Weg. Streckte man also Naos Füße, verlor er sein Gleichgewicht und viel auf die Unterarme. Der reale Nao verlor nicht sein Gleichgewicht.
-
-Eine Vermutung ist, da es verschiedene Naos mit leicht abweichenden Abmessungen gibt, siehe hierfür die [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/family/robots/dimensions_robot.html), dass die Maße des im Rahmen dieser Arbeit genutzten Naos nicht den Maßen des simulierten Naos entsprechen und deshlab sich die Füße im Weg sthen.
-
-TODO: Konnte (nicht) bestätigt werden
-
-Eine andere Vermutung ist, dass der Simulierte Nao sich anders verhällt als der Reale, da die Implementierung der Beispielwelt nicht vollständig oder fehlerfrei ist und sich daher Differenzen im Verhalten ergeben.
-
-TODO
 
 
-## Fazit: Simulation vs. Realität
-
-Um unnötige Schäden und Abnutzungen am Nao zu minimieren oder gar zu vermeiden, ist eine Simulation sehr wichtig.
-Für den konkreten Bewegungsablauf innerhalb dieser Arbeit, war er besonders am Übergang von Crunch-Haltung zum Vierfüßlerstand  unabdingbar, da durch die Simulation bewertet werden konnte, dass dieser Sturz dem Nao zuzumuten ist.
-
-Die Simulation ist auch sehr hilfreich, um ein Gespühr und Verständnis für die Bewegungen und Bewegungsabläufe des Roboters zu erlangen.
-
-Die Implementierung mit Simulation erfolgt im ersten Moment auch schneller als die direkte Implementierung am Nao:
-* Man sieht direkt welche Auswirkungen eine Bewegung hat, ohne permanentes neuübertragen des Codes auf den Nao.
-* Der simulierte Nao hat keinen Akku, den man unter Zeitaufwand laden muss usw.
-
-
-Nach dem eine erste Implementierung zur Simulation vorliegt, die dem Nao zuzumuten ist, empfiehlt sich 
 
 
 
