@@ -132,10 +132,9 @@ Die Implementierung ist derart klein schrittig umgesetzt worden, dass teilweise 
 Durch Kopieren der Boxen, wurden sie wieder verwendet.
 Boxen mit gleichem Namen, sind in der Implemntierung zu dieser Projektarbeit immer identisch.
 
-Unterscheidet sich der Name einer Timeline-Box lediglich in der Präposition (Beispiel: rechts/links oder R/L), so handelt sich dabei um gespiegelte Boxen. Wenn beispielsweise in der einen Box der linke Fuß bewegt wird, so wird in der dazugehörigen gespigelten Box, das rechte Fuß bewegt, der Bewegungsablauf ist dabei der selbe nur eben seitengespigelt.
+Unterscheidet sich der Name einer Timeline-Box lediglich in der Präposition (Beispiel: rechts/links oder R/L), so handelt sich dabei um gespiegelte Boxen. Wenn beispielsweise in der einen Box der linke Fuß bewegt wird, so wird in der dazugehörigen gespigelten Box, der rechte Fuß bewegt. Der Bewegungsablauf der beiden Boxen ist dabei der selbe nur eben seitengespigelt.
 
 Nun folgt eine Listung der verwendeten Boxen in der finalen Implementierung und was sich dahinter verbirgt.
-
 
 * "Crouch", Box-Typ: Goto Posture-Box
   Nao nimmt eine Hockende Haltung ein.
