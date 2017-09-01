@@ -27,7 +27,7 @@ Inspiration für die umgesetzte Krabbelbewegung kamen aus einigen Youtube-Videos
 
 
 
-## Simulationsumgebung und Verbinden mit Chore![Screenshot](graphe
+## Simulationsumgebung und Verbinden mit Choregraphe
 
 Im Rahmen dieser Arbeit wird die Implementierung mit Webots Pro simuliert, bevor die Implementierung auf den Nao übertragen wird.
 
@@ -62,7 +62,7 @@ Bis diese Meldung kommt, kann gelegentlich etwas Zeit vergehen.
 Geduld, ein neustart des Programms verzögert das Problem nur, es ändert nichts.
 Im Rahmen der Arbeit konnte nicht geklärt werden, wodurch diese Verzögerung eintraten.
 
-Über das grüne Verbindungssymbol (siehe nachfolgende Abbildung) oder `Ctr+Sht+C` öffnet sich der Verbindungsdialog.
+Über das grüne Verbindungssymbol (siehe nachfolgende Abbildung) oder `Ctr+Sht+C` öffnet sich der Verbindungsdialog. 
 
 ![Connect To Dialog in Choregraphe]( https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Choreographe/ConnectionWithWebots.png)
 
@@ -100,7 +100,7 @@ Wichtige Besonderheiten, dieser "Goto Posture"-Box, die hier genutzt werden:
 
    1. Der Nao kommt aus fast jeder beliebigen Position, in die gewählte Haltung
    1. Diese Haltungen sind vordefiniert und können jeder Zeit eingesetzt werden
-
+ 
 * Hinweise:
   1. Webots kann den Bewegungsablauf bis zur gewünschten Haltung nicht immer simulieren.
      In diesem Fall, ist das nicht problematisch, da die "Goto Posture"-Box zu Beginn des implementierten Bewegungsablaufes verwendet wird. Ein Neustart der Simulation und ein erneutes Verbinden mit Choregraphe reicht um die vollständige Simulation des Bewegungsablaufs neuzustarten.
@@ -136,4 +136,27 @@ Unterscheidet sich der Name einer Timeline-Box lediglich in der Präposition (Be
 
 Nun folgt eine tabellarische Listung der verwendeten Boxen, der finalen Implementierung und was sich dahinter verbirgt.
 
-TODO
+
+* "Crouch", Box-Typ: Goto Posture-Box
+  Nao nimmt eine Hockende Haltung ein.
+
+* "Stretching arms", Box-Typ: Timeline-Box
+  Nao strekt die Arme von sich.
+
+* "Kneel down", Box-Typ: Timeline-Box
+  Nao kippt vorne über in einen stabilen Vierfüßlerhaltung.
+
+* "Legs", Box-Typ: Timeline-Box 
+  Beine werden für die Krabbelbewegung Postitioniert. 
+
+* "Arm rotation", Box-Typ: Timeline-Box
+  Die Arme werden für die Krabbelbewegung Postitioniert.
+
+* "Bending {L|R} Arm", Box-Typ: Timeline-Box 
+  Hier wird das Beugen des rechten bzw. der linke Arms ausgeführt.
+
+* "Stretching {L|R} Arm", Box-Typ: Timeline-Box 
+  Der rechte bzw. linke Arm wird gestreckt.
+
+* "{L|R} Leg", Box-Typ: Timeline-Box
+  Das rechte bzw. linke Bei bewegt sich nach vorne.
