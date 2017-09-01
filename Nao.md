@@ -21,4 +21,7 @@ Den Akkustand erfährt man über die [Nao-Webpage](http://doc.aldebaran.com/2-1/
 Liegt der Akku-Ladestand unter 40%, so informiert der Nao seine Umgebung via Sprachausgabe darüber.
 Ist der Ladestand zu niedrig, informiert er auch darüber und das dass er sich nun abschaltet.
 
+## Verbinden von Choregraphe und Nao
 
+Aldebaran hat eine [hilfreiche Anleitung](http://doc.aldebaran.com/2-1/software/choregraphe/connection_widget.html), wie man den Nao mit Choregrahe verbindet.
+Weiter unten auf https://github.com/xi2420/NaoRoboter/wiki/der verlinkten Seite findet man auch Hilfestellung bei Verbindungsfehlern oder Verbindungsproblmenen.
