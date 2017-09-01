@@ -1,7 +1,6 @@
 # Der Nao
 
-Durch die [Typbeschreibungen durch Aldebaran](http://doc.aldebaran.com/2-1/family/body_type.html) konnte der vor Ort eingesetzte Nao als ein Nao der Version 5 identifiziert werden.
-
+Durch die [Typbeschreibungen durch Aldebaran](http://doc.aldebaran.com/2-1/family/body_type.html) konnte der vor Ort eingesetzte Nao als ein Nao der Version 5.0 und der Bauart H25 identifiziert werden.
 
 ## Anschalten des Nao
 Wie aus der [Hersteller-Anleitung](http://doc.aldebaran.com/2-1/nao/nao-turn-on.html) hervorgeht, schaltet man den Nao an, in dem man den Knopf auf seiner Brust einmal drückt.
