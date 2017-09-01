@@ -59,8 +59,14 @@ Als weiterführende Arbeit, könnte man den Bewegungsablauf optimieren, sodass M
 
 Hierbei könnte das Arbeiten mit so genannten [Behavior layers](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html) helfen. Durch "Behavior layers" können mehrere Bewegungen, so genannte "behaviour keyframes" (sequenzielle organisierte Bewegungen), zeitgleich ausgeführt werden und ergeben dadurch einen flüssigere Bewegung.
 
-Die Optimierung, konnte auf Grund des Zeitrahmens, in dieser Arbeit nicht mehr umgesetzt werden. 
+Kapitel : Simulation vs. Realität
 
 TODO
 
+Eine Vermutung ist, da es verschiedene Naos mit leicht abweichenden Abmessungen gibt, siehe hierfür die [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/family/robots/dimensions_robot.html), dass die Maße des im Rahmen dieser Arbeit genutzten Naos nicht den Maßen des simulierten Naos entsprechen und deshlab sich die Füße im Weg sthen.
 
+TODO: Konnte (nicht) bestätigt werden
+
+Eine andere Vermutung ist, dass der Simulierte Nao sich anders verhällt als der Reale, da die Implementierung der Beispielwelt nicht vollständig oder fehlerfrei ist und sich daher Differenzen im Verhalten ergeben.
+
+TODO
