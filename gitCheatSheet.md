@@ -2,12 +2,15 @@
 
 Nun folgt eine **kleine** Übersicht, der am häufigsten genutzten Git-Befehle, die zur Nutzung von Git mit GitHub nützlich sein könnten.
 
-Hier wird nicht die Grundidee und -Arbeitsweise von Git erklärt. Das hier ist lediglich als kleines Cheat-Sheet gedacht.
-Wer mal kurz eine Befehl nachschlagen will, muss dann nicht googlen, sondern findet das hier im Folgenden Aufgelistet.
+Hier wird nicht die Grundidee und Arbeitsweise von Git erklärt. Das hier ist lediglich als kleines Cheat-Sheet gedacht.
 
-Wer jedoch gerne mal verstanden haben will, wie Git funktioniert, dem empfehle ich den Vortag: TODO
 
 ### Klonen eines GitHub Projektes
+
+Das lokale speichern eines globalen Projekts, nennt man klonen.
+Das klonen eines besthenden Github-Projekts erfolgt duch `$ git clone <URL>`
+
+Das vorliegende Projekt kann also duch `$ git clone https://github.com/xi2420/NaoRoboter.git` geklont werden. 
 
 ### Add 
 Gespeicherte Änderungen werden durch `$ git add <Dateiname>` hinzugefügt
@@ -49,8 +52,6 @@ Lediglich beim Klonen muss auf die Endung .wiki geachtet werden.
   Dann findet man das dazugehörige Wiki, falls es angelegt wurde unter:
   `https://github.com/xi2420/NaoRoboter.wiki.git`
   
-  TODO: screenshot
-
 Handelt es sich um ein Wiki, in Markdown-Syntax, so hat man nun nach dem Klonen ein Verzeichnis, in dem sich Markdown-Dateien befinden, die durch beliebige Texteditoren bearbeitet werden können.
 
 Markdown ist die Standard Syntax. Diese kann auf GitHub geändert werden, siehe Screenshot:
@@ -60,7 +61,7 @@ TODO
 
 Schnelle Hilfe gibt es per Klick auf die Schaltfläche "Help" in GitHub:
 
-TODO: Screenshot
+![githubHelp](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/GitHubMarkdownHelp.png)
 
 Eine Ausführliche Dokumentation für Markdown findet sich auf [markdown.de](http://markdown.de/)
 
