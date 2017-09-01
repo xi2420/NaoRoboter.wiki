@@ -110,8 +110,26 @@ Dabei sind, wie in der folgenden Abbildung zu sehen, die schwarzen Dreiecke die 
 
 Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html), verwendet. Diese ermöglichen das nutzen von "behaviour keyframes" (sequenzielle organisierte Bewegungen), die hinter einander ausgeführt werden können. Mit so genannten "Behavior layers", lassen sich diese Keyframes zeitgleich ausgeführt werden, siehe dazu auch das Kapitel "Ausblick".
 
+Die Bewegungen innerhalb eines Keyframes, werden definiert, indem die Winkel der Gelenke im graphischen Editor, wie in der folgenden Abbildung gezeigt, per Schieberegler verädert werden.
 
+TODO Screenshot
 
+* Hinweise:
+  * Timeline-Boxen können kopiert und so wieder verwendet werden.
 
+  * Keyframes können einzeln oder als komplette Timeline gespiegelt werden.
+
+## Konventionen im Code
+
+Die Implementierung ist derart klein schrittig umgesetzt worden, dass teilweise pro Timeline-Box nur eine Bewegung erfolgt.
+
+Durch Kopieren der Boxen, wurden sie wieder verwendet.
+Boxen mit gleichem Namen, sind in der Implemntierung zu dieser Projektarbeit immer identisch.
+
+Unterscheidet sich der Name einer Timeline-Box lediglich in der Präposition (Beispiel: rechts/links oder R/L), so handelt sich dabei um gespiegelte Boxen. Wenn beispielsweise in der einen Box der linke Fuß bewegt wird, so wird in der dazugehörigen gespigelten Box, das rechte Fuß bewegt, der Bewegungsablauf ist dabei der selbe nur eben seitengespigelt.
+
+Nun folgt eine tabellarische Listung der verwendeten Boxen, der finalen Implementierung und was sich dahinter verbirgt.
+
+TODO
 
 
