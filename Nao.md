@@ -1,4 +1,4 @@
-# Der Nao
+# Umgang mit dem Nao
 
 Durch die [Typbeschreibungen durch Aldebaran](http://doc.aldebaran.com/2-1/family/body_type.html) konnte der vor Ort eingesetzte Nao als ein Nao der Version 5.0 und der Bauart H25 identifiziert werden.
 
