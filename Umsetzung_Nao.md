@@ -22,17 +22,17 @@ Ein Eigenversuch bestätigte, dass der Nao dennoch dazu in der Lage ist, diese H
 
 Eine weitere Schwierigkeit ergab sich beim Strecken der Füße, nachdem der simulierte Nao im Viefüßlerstand angekommen ist. In der Simulation, standen sich die Füße im Weg. Streckte man also Naos Füße, verlor er sein Gleichgewicht und viel auf die Unterarme. Der reale Nao verlor nicht sein Gleichgewicht.
 
-Eine Vermutung ist, da es verschiedene Naos mit leicht abweichenden Abmessungen gibt, siehe hierfür die [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/family/robots/dimensions_robot.html), dass die Maße des im Rahmen dieser Arbeit genutzten Naos nicht den Maßen des simulierten Naos entsprechen und deshlab sich die Füße im Weg sthen.
+Eine Vermutung ist, da es verschiedene Naos mit abweichenden Abmessungen gibt, siehe hierfür die [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/family/robots/dimensions_robot.html), dass die Maße des im Rahmen dieser Arbeit genutzten Naos nicht den Maßen des simulierten Naos entsprechen und deshlab sich die Füße im Weg sthen.
 
-TODO: Konnte (nicht) bestätigt werden
+Durch die [Typbeschreibungen durch Aldebaran](http://doc.aldebaran.com/2-1/family/body_type.html) konnte Marvin als ein Nao V5.0 identifiziert werden.
 
-Eine andere Vermutung ist, dass der Simulierte Nao sich anders verhällt als der Reale, da die Implementierung der Beispielwelt nicht vollständig oder fehlerfrei ist und sich daher Differenzen im Verhalten ergeben.
+Wie im folgenden Screenshot zu sehen ist, wurde in der simulierten Beispielwelt der Nao V5.0, der Bauart H25 modeliert. 
 
-TODO
+[Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Screenshot2017-08-11.png)
 
-Die erste Implementierung des Bewegungsablaufes ist in der Simulation sehr identisch zur den tatsächlichen Bewegungen des kleinen Roboters.
+Daraus folgt, die Vermutung, dass die Modelierung des Nao V5.0 H25 fehlerhaft oder zumindest nicht vollständig ist. Dieser Frage wurde im Rahmen dieser Arbeit aus Zietgründen nicht weiter nach gegeangen. 
 
-Es gibt Abweichungen in der Bewegungsgeschwindigkeit, damit war zu rechnen, da Webots Pro Schwierigkeiten hatte, die Bewegungen in Echtzeit zu berechnen, was auf die Grafikkartentreiber zurück zu führen ist. Die simulierten Bewegungen sind auch flüssiger als die tatsächlichen Bewegungen.
+Desweiteren gibt es Abweichungen in der Bewegungsgeschwindigkeit, damit war zu rechnen, da Webots Pro Schwierigkeiten hatte, die Bewegungen in Echtzeit zu berechnen, was auf die Grafikkartentreiber zurück zu führen ist. Die simulierten Bewegungen sind auch flüssiger als die tatsächlichen Bewegungen.
 
 Daraus ergaben sich im Gespräch mit den Betreuern zwei Fragen:
 
@@ -78,7 +78,7 @@ Nach dem eine erste Implementierung zur Simulation der kritischen Bewegungen erf
 
 So können gewonnene Erfahrungen aus der ersten Implementierung sofort in die zweite Implementierung einfließen, wodurch sich der geplante Bewegungsablauf womöglich optimieren lässt.
 
-Dies wurde in dieser Arbeit teilweise schon so umgesetzt. Es wurden am Ende dieser Projektarbeit zwei Choregraphe-Projekte abgegeben. Eines, welches die erste Implementierung zur Simulation enthält und eine weiters Projekt, welches die tatsächliche Implementierung am Nao enthält.
+Dies wurde in dieser Arbeit teilweise schon so umgesetzt. Dieser Projektarbeit liegen zwei Choregraphe-Projekte bei. Eines, welches die erste Implementierung zur Simulation enthält und eine weiters Projekt, welches die tatsächliche Implementierung am Nao enthält.
 
 Die im Kapitel Aufgabenanalyse identifizierten Aufgabenteile wurden alle umgesetzt:
 
@@ -91,6 +91,10 @@ Die im Kapitel Aufgabenanalyse identifizierten Aufgabenteile wurden alle umgeset
 
 ## Ausblick
 
-Als weiterführende Arbeit, könnte man den Bewegungsablauf optimieren, sodass Marvins Bewegungen (noch) flüßiger erfolgen und der Bewegungsablauf womöglich vereinfachen.
+Als weiterführende Arbeit, könnte man den Bewegungsablauf optimieren, sodass Marvins Bewegungen (noch) flüßiger erfolgen und der Bewegungsablauf womöglich vereinfachen und weiter optimieren.
 
 Hierbei könnte das Arbeiten mit so genannten [Behavior layers](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html) helfen. Durch "Behavior layers" können mehrere Bewegungen, so genannte "behaviour keyframes" (sequenzielle organisierte Bewegungen), zeitgleich ausgeführt werden und ergeben dadurch einen flüssigere Bewegung.
+
+Wie im vorigen Kapitel erwähnt wurde in der Simulation ein Modell des Nao V5.0, der Bauart H25 genutzt. Dies entspricht, dem für diese Arbeit genutzten Nao, dennoch gab es Verhaltensabweichungen zwischen der Simulation und dem realten Verhalten. In einer weiterführenden Arbeit könnte, die Modelierung im Webots aaraus folgt, die Vermutung, dass die Modelierung des Nao V5.0 H25 fehlerhaft oder zumindest nicht vollständig ist. Dieser Frage wurde im Rahmen dieser Arbeit aus Zietgründen nicht weiter nach gegeangen.
+nalysiert und gegebenenfalls vervollständigt oder optimiert werden.
+ 
