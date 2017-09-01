@@ -52,12 +52,7 @@ Lediglich beim Klonen muss auf die Endung .wiki geachtet werden.
   Dann findet man das dazugehörige Wiki, falls es angelegt wurde unter:
   `https://github.com/xi2420/NaoRoboter.wiki.git`
   
-Handelt es sich um ein Wiki, in Markdown-Syntax, so hat man nun nach dem Klonen ein Verzeichnis, in dem sich Markdown-Dateien befinden, die durch beliebige Texteditoren bearbeitet werden können.
-
-Markdown ist die Standard Syntax. Diese kann auf GitHub geändert werden, siehe Screenshot:
-
-TODO
-
+Handelt es sich um ein Wiki in Markdown-Syntax, so hat man nun nach dem Klonen ein Verzeichnis, in dem sich Markdown-Dateien befinden, die durch beliebige Texteditoren bearbeitet werden können.
 
 Schnelle Hilfe gibt es per Klick auf die Schaltfläche "Help" in GitHub:
 
