@@ -28,7 +28,7 @@ Durch die [Typbeschreibungen durch Aldebaran](http://doc.aldebaran.com/2-1/famil
 
 Wie im folgenden Screenshot zu sehen ist, wurde in der simulierten Beispielwelt der Nao V5.0, der Bauart H25 modeliert. 
 
-[Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Screenshot2017-08-11.png)
+![Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Screenshot2017-08-11.png)
 
 Daraus folgt, die Vermutung, dass die Modelierung des Nao V5.0 H25 fehlerhaft oder zumindest nicht vollständig ist. Dieser Frage wurde im Rahmen dieser Arbeit aus Zietgründen nicht weiter nach gegeangen. 
 
