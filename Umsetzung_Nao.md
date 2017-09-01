@@ -10,7 +10,7 @@ Nach erfolgreichem Verbinden von Choregraphe und Marvin, kann das Programm aus d
 
 ## Simulation vs. Realität
 
-Im folgenden werden die im Rahmen dieser Arbeit aufgetretenen Abweichungen zwischen der Simulation und der Ralität analysiert beschrieben und erklärt.
+Im folgenden werden die im Rahmen dieser Arbeit aufgetretenen Abweichungen zwischen der Simulation und der Ralität analysiert, beschrieben und erklärt.
 
 Wie bereits beschrieben Webots, kann den Bewegungsablauf bis zur gewünschten "Predefined Posture" nicht immer simulieren. Die LyingBelly-Haltung konnte beispielsweise gar nicht simuliert werden. 
 Ein Eigenversuch bestätigte, dass der Nao dennoch dazu in der Lage ist, diese Haltungen einzunehmen.
@@ -56,12 +56,15 @@ Daraus ergaben sich im Gespräch mit den Betreuern zwei Fragen:
 
   Scheinbar werden Berechnungen teilweise auf der Grafikkarte ausgeführt, aber mindestens wird mit den Funktionen aus den genannten Libries zur Implementierung des OpenGL-Standards gerechnet.
 
+* Hinweis:
+  Abweichungen zwischen Simulation und Realität können immer auch dann Auftreten, wenn Schäden am Roboter (Gelenke, Motoren) existieren.
+
 ## Ergebnisse und Konsequenzen
 
 Nachfolgend werden die erlangten Erkentnisse aus den vorangegangen Kapiteln zusammen gefasst.
 
 Um unnötige Schäden und Abnutzungen am Nao zu minimieren oder gar zu vermeiden, ist eine Simulation sehr wichtig.
-Für den konkreten Bewegungsablauf innerhalb dieser Arbeit, war er besonders am Übergang von Crunch-Haltung zum Vierfüßlerstand  unabdingbar, da durch die Simulation bewertet werden konnte, dass dieser Sturz dem Nao zuzumuten ist.
+Für den konkreten Bewegungsablauf innerhalb dieser Arbeit, war er besonders am Übergang von Crouch-Haltung zum Vierfüßlerstand unabdingbar, da durch die Simulation bewertet werden konnte, dass dieser Sturz dem Nao zuzumuten ist.
 
 Die Simulation ist auch sehr hilfreich, um ein Gespühr und Verständnis für die Bewegungen und Bewegungsabläufe des Roboters zu erlangen.
 
