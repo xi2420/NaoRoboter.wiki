@@ -25,6 +25,8 @@ Inspiration für die umgesetzte Krabbelbewegung kamen aus einigen Youtube-Videos
 * [Nao crawling](https://www.youtube.com/watch?v=hlWUQAEbpX0)
 * [Crawling Nao robot learned by cpg-actor-critic](https://www.youtube.com/watch?v=6CtKSDQV9sw)
 
+
+
 ## Simulationsumgebung und Verbinden mit Choregraphe
 
 Im Rahmen dieser Arbeit wird die Implementierung mit Webots Pro simuliert, bevor die Implementierung auf den Nao übertragen wird.
@@ -112,7 +114,7 @@ Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebara
 
 Die Bewegungen innerhalb eines Keyframes, werden definiert, indem die Winkel der Gelenke im graphischen Editor, wie in der folgenden Abbildung gezeigt, per Schieberegler verädert werden.
 
-TODO Screenshot
+![Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/WebotsModel.png)
 
 * Hinweise:
   * Timeline-Boxen können kopiert und so wieder verwendet werden.
