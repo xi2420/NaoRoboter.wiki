@@ -74,9 +74,7 @@ Die Implementierung mit Simulation erfolgt im ersten Moment auch schneller als d
 
 Nach dem eine erste Implementierung zur Simulation der kritischen Bewegungen erfolgt, empfiehlt sich eine weitere Implementierung am Nao, da es wie im vorigen Kapitel beschrieben Abweichungen im Verhalten zwischen Simulation und Realität gibt.
 
-Gewonnene Erfahrungen aus der ersten Implementierung zur Simulation können so in die zweite Implementierung einfließen, wodurch sich der geplante Bewegungsablauf womöglich optimieren lässt.
-
-Dies wurde in dieser Arbeit teilweise schon so umgesetzt. Dieser Projektarbeit liegen zwei Choregraphe-Projekte bei. Eines, welches die erste Implementierung zur Simulation enthält und eine weiters Projekt, welches die tatsächliche Implementierung am Nao enthält.
+Gewonnene Erfahrungen aus der ersten Implementierung zur Simulation können so in die zweite Implementierung am Nao einfließen, wodurch sich der geplante Bewegungsablauf optimieren lässt.
 
 Die im Kapitel Aufgabenanalyse identifizierten Aufgabenteile wurden alle umgesetzt:
 
