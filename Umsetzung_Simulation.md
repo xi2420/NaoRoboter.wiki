@@ -27,7 +27,7 @@ Inspiration für die umgesetzte Krabbelbewegung kamen aus einigen Youtube-Videos
 
 
 
-## Simulationsumgebung und Verbinden mit Choregraphe
+## Simulationsumgebung und Verbinden mit Chore![Screenshot](graphe
 
 Im Rahmen dieser Arbeit wird die Implementierung mit Webots Pro simuliert, bevor die Implementierung auf den Nao übertragen wird.
 
@@ -35,7 +35,12 @@ Theoretisch sind auch andere Simulationsumgebungen denkbar, siehe hierfür die [
 
 Generell kann mit Webots Pro mehr als nur ein Nao simuliert werden und es können ganze Landschaftsaufbauten modeliert werden, in denen sich beliebige und beliebig viele Roboter bewgen lassen.
 
-Um einen einzelnen Nao Roboter zu simulieren, sucht man, wie in der [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html) beschrieben unter `File -> Open Sample World... -> robots/aldebaran/nao.wbt`
+Um einen einzelnen Nao Roboter zu simulieren, braucht man ein Modell des Naos in Webots.
+Für diese Arbeit wurde das Modell einer vorgefertigten Beispielwelt gewählt.
+Diese und andere findet man, wie in der [Aldebaran-Dokumentation](http://doc.aldebaran.com/2-1/software/webots/webots_index.html) beschrieben unter `File -> Open Sample World... -> robots/aldebaran/nao.wbt`
+
+Im Rahmen dieser Arbeit wurde ein Nao V5.0 der Bauart H25 genutzt, welcher im genannten Modell implementiert ist.
+In dem Modell, steht ein einzelner Nao auf einem gekachelten Untergrund. Diese Kacheln waren für die Implementierung sehr hilfreich, da über diese Kacheln die Bewegungsgeschwindikeit und -Richtung visuell wahrnehmbar werden.
 
 Um nicht blind zu implementieren sollte man **vor dem Start** von Choregraphe die Simulationssoftware Webots starten.
 
@@ -102,7 +107,6 @@ Wichtige Besonderheiten, dieser "Goto Posture"-Box, die hier genutzt werden:
    
   1. Es kann passieren, dass der Nao beim Berechnen des Bewegungsablaufs von der beliebigen Startposition in die gewünschte Haltung länger braucht oder sogar keinen Bewegungsablauf findet. Dies kann behoben werden, in dem der Nao bewegt (hin gesetzt/gelegt) und die Programmübertragung neu gestartet wird. Siehe hierzu auch das Kapitel "Verbinden von Choregraphe und Nao".
 
-
 ![edit Posture](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/editPosture.png)
 
 Verbunden werden die einzelnen Boxen, durch Ziehen (halten der rechten Maustaste) von Verbinungslinien.
@@ -114,7 +118,7 @@ Für alle weiteren Bewegungsabläufe wurden [Timeline-Boxen](http://doc.aldebara
 
 Die Bewegungen innerhalb eines Keyframes, werden definiert, indem die Winkel der Gelenke im graphischen Editor, wie in der folgenden Abbildung gezeigt, per Schieberegler verädert werden.
 
-![Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/WebotsModel.png)
+![Screenshot](https://github.com/xi2420/NaoRoboter/blob/master/Screenshots/Screenshot2017-08-11.png)
 
 * Hinweise:
   * Timeline-Boxen können kopiert und so wieder verwendet werden.
@@ -133,5 +137,3 @@ Unterscheidet sich der Name einer Timeline-Box lediglich in der Präposition (Be
 Nun folgt eine tabellarische Listung der verwendeten Boxen, der finalen Implementierung und was sich dahinter verbirgt.
 
 TODO
-
-
