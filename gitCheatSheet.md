@@ -1,6 +1,6 @@
 ## Kleines Git-1-mal-1
 
-Nun folgt eine **kleine** Übersicht, der am häufigsten genutzten Git-Befehle, die zur Nutzung von Git mit GitHub nützlich sein könnte.
+Nun folgt eine **kleine** Übersicht, der am häufigsten genutzten Git-Befehle, die zur Nutzung von Git mit GitHub nützlich sein könnten.
 
 Hier wird nicht die Grundidee und -Arbeitsweise von Git erklärt. Das hier ist lediglich als kleines Cheat-Sheet gedacht.
 Wer mal kurz eine Befehl nachschlagen will, muss dann nicht googlen, sondern findet das hier im Folgenden Aufgelistet.
