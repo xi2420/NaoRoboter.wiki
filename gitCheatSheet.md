@@ -9,23 +9,33 @@ Wer jedoch gerne mal verstanden haben will, wie Git funktioniert, dem empfehle i
 
 ### Klonen eines GitHub Projektes
 
-### Statusabfrage
+### Add 
+Gespeicherte Änderungen werden durch `$ git add <Dateiname>` hinzugefügt
 
-$ git status
+### Commit
 
-### Add und Commit
+Das hinzufügen einer Kurzbeschreibung zur hinzugefügten Änderung erfolgt durch `$ git commit -m "Kurzbeschreibung"`
 
 ### Anlegen eines Branchs
 
+Es empfiehlt sich neben dem Masterbranch lokal mindestens einen weiteren Branch zu pflegen, auf dem aktiv Entwickelt wird.
+Dieser kann beispiesweise _devel_ heißen und wird mit `$ git checkout -b devel` erzeugt.
+
+### Wechseln auf einen anderen Branch
+
+Das Wechseln auf einen anderen Branch erfolgt mit `$ git checkout <Branchname>`
+
 ### Merge
 
-### Klonen eines GitHub Projektes
+Möchte man gemachte Änderungen eines Branchs (branch2) dem aktuellen Branch (branch1) hinzufügen, so stellt man zuerst sicher, dass man auf branch1 ist, durch `$ git checkout branch1`.
 
-### Statusabfrage
+Mit `$ git merge <branch2>` werden die gewollten Änderungen vom branch2 in branch1 zusammengeführt.
 
 ### Push und Pull
 
-### 
+Mit `$ git push` wird der lokale Masterbranch auf das globale Github-Projekt übertragen.
+
+Mit `$ git pull` werden Änderungen aus dem globalen Masterbranch aus dem Github-Projekt, dem lokelen Git-Projekt hinzugefügt.
 
 ## GitHub-Wiki
 
