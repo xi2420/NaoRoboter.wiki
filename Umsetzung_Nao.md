@@ -59,9 +59,9 @@ Daraus ergaben sich im Gespräch mit den Betreuern zwei Fragen:
 * Hinweis:
   Abweichungen zwischen Simulation und Realität können immer auch dann Auftreten, wenn Schäden am Roboter (Gelenke, Motoren) existieren.
 
-## Ergebnisse und Konsequenzen
+## Ergebnisse und Erkentnisse
 
-Nachfolgend werden die erlangten Erkentnisse aus den vorangegangen Kapiteln zusammen gefasst.
+Nachfolgend werden die erlangten Erkentnisse und daruas resultierenden Ergebnisse aus den vorangegangen Kapiteln zusammen gefasst.
 
 Um unnötige Schäden und Abnutzungen am Nao zu minimieren oder gar zu vermeiden, ist eine Simulation sehr wichtig.
 Für den konkreten Bewegungsablauf innerhalb dieser Arbeit, war er besonders am Übergang von Crouch-Haltung zum Vierfüßlerstand unabdingbar, da durch die Simulation bewertet werden konnte, dass dieser Sturz dem Nao zuzumuten ist.
@@ -71,6 +71,7 @@ Die Simulation ist auch sehr hilfreich, um ein Gespühr und Verständnis für di
 Die Implementierung mit Simulation erfolgt im ersten Moment auch schneller als die direkte Implementierung am Nao:
 * Man sieht direkt welche Auswirkungen eine Bewegung hat, ohne langwieriges übertragen des Codes auf den Nao. Dies kostet Zeit, da er dann aus der aktuellen Position den Bewegungsablauf in die Startporition noch zusätzlich zum implementierten Bewegungsablauf berechnen muss.
 * Der simulierte Nao hat keinen Akku, den man unter Zeitaufwand laden muss. Die Ladezeit ist nicht sehr lange, jeodch gemessen, daran dass eine Akkuladung auch etwa anderthalb Stunden hält, vermeidenswert.
+* In der Simulation erhitzen keine Gelenke, die regelmäßige Bewegungspausen fordern. Im Bezug auf die hier beschriebene Implementierung sollte erwähnt werden: Mit Überhitzten Gelenken, schafft es Marvin nicht aus der Crouch-Haltung in die Vierfüßlerposition. Der Sturz wird zu erst unkoordiniert und instabil, bei weiterem Versuchen, kann es passieren, dass Marvin auf den Kopf fällt, da seine Arme sein Gewicht nicht mehr halten können.
 
 Nach dem eine erste Implementierung zur Simulation der kritischen Bewegungen erfolgt, empfiehlt sich eine weitere Implementierung am Nao, da es wie im vorigen Kapitel beschrieben Abweichungen im Verhalten zwischen Simulation und Realität gibt.
 
@@ -87,7 +88,7 @@ Die im Kapitel Aufgabenanalyse identifizierten Aufgabenteile wurden alle umgeset
 
 ## Ausblick
 
-Als weiterführende Arbeit, könnte man den Bewegungsablauf optimieren, sodass Marvins Bewegungen (noch) flüßiger erfolgen und der Bewegungsablauf womöglich vereinfachen und weiter optimieren.
+Als weiterführende Arbeit, könnte man den Bewegungsablauf optimieren, sodass Marvins Bewegungen (noch) flüßiger erfolgen und den Bewegungsablauf womöglich vereinfachen und weiter optimieren.
 
 Hierbei könnte das Arbeiten mit so genannten [Behavior layers](http://doc.aldebaran.com/2-1/software/choregraphe/panels/timeline_panel.html) helfen. Durch "Behavior layers" können mehrere Bewegungen, so genannte "behaviour keyframes" (sequenzielle organisierte Bewegungen), zeitgleich ausgeführt werden und ergeben dadurch einen flüssigere Bewegung.
 
